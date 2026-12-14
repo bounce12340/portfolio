@@ -38,7 +38,7 @@
 - [今天中午吃什麼？午餐抽籤](https://bounce12340.github.io/lunch-lottery/): 為 AI 社課學員做的激勵範例：用 AI 幾分鐘做出的午餐抽籤網頁。（上線） 
 
 ## Articles 文章
-- [12 週企業內部 AI 社課：帶約 28 位同事動手用 AI](https://joshtsai-portfolio.contextneedle.com/articles/in-house-ai-club-12-weeks/): Josh Tsai 說明 12 週企業內部 AI 社課的做法：每週三 18:00–19:00、固定 5＋20＋30＋5 分鐘節奏、兩期內容，以及以 GitHub Codespaces 解決電腦權限限制。
+- [12 週企業內部 AI 社課：帶約 28 位同事動手用 AI](https://joshtsai-portfolio.contextneedle.com/articles/in-house-ai-club-12-weeks/): Josh Tsai 說明 12 週企業內部 AI 社課的做法：每週三 18:00–19:00、固定 5＋20＋30＋5 分鐘節奏與兩期內容。
 - [醫藥法規背景為什麼適合搭配 AI Agent](https://joshtsai-portfolio.contextneedle.com/articles/regulatory-affairs-meets-ai-agents/): 外商醫藥法規經理 Josh Tsai 說明，為什麼法規工作的查證習慣適合搭配 AI Agent：Living Research 八步循環、多 Agent 分工，以及支援 MCP 的專案與排程系統。
 
 ## Contact 聯絡
