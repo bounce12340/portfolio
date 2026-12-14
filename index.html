@@ -147,6 +147,15 @@ footer{padding:28px 0 40px;font-size:14px;color:var(--mute)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .aur i{opacity:.38}}
 @media(max-width:560px){.ctl{margin-left:auto}}
 </style>
+<style>
+.ph{padding:0;margin:0;overflow:hidden;position:relative;min-height:300px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.ph figcaption{position:absolute;left:12px;right:12px;bottom:12px;padding:12px 16px;border-radius:18px;background:rgba(15,18,32,.45);color:#fff;-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);border:1px solid rgba(255,255,255,.25)}
+.ph figcaption b{display:block;font:700 20px "Space Grotesk"}
+.ph figcaption span{font-size:14px;opacity:.9}
+@media(max-width:560px){.ph{min-height:0;aspect-ratio:1}.em{display:none}}
+.btn{white-space:nowrap}
+</style>
 <div class="aur" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 <nav><div class="wrap"><b>Josh</b><a href="#exp" data-i="nExp"></a><a href="#works" data-i="nWorks"></a><a href="#courses" data-i="nCourses"></a><a class="cta" data-mail href="mailto:bounceto12340@gmail.com" data-i="nInvite"></a>
  <div class="ctl"><div class="seg" role="group" aria-label="Language"><button type="button" data-lang="zh" lang="zh-Hant">中</button><button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="ja" lang="ja">日</button></div><button type="button" class="thm" id="thm"></button></div>
@@ -156,15 +165,16 @@ footer{padding:28px 0 40px;font-size:14px;color:var(--mute)}
  <div class="t intro w2 h2">
   <h1><span class="a" data-i="h1a" style="background:none;-webkit-background-clip:initial;background-clip:initial;color:inherit"></span><br><span data-i="h1b"></span></h1>
   <p data-i="intro"></p>
-  <div class="btns"><a class="btn p" data-mail href="mailto:bounceto12340@gmail.com" data-i="bMail"></a><button type="button" class="btn s" data-copy><span data-i="bCopy"></span>&nbsp;bounceto12340@gmail.com</button><a class="btn s" href="#works" data-i="bWorks"></a></div>
+  <div class="btns"><a class="btn p" data-mail href="mailto:bounceto12340@gmail.com" data-i="bMail"></a><button type="button" class="btn s" data-copy><span data-i="bCopy"></span><span class="em">&nbsp;bounceto12340@gmail.com</span></button><a class="btn s" href="#works" data-i="bWorks"></a></div>
  </div>
+ <figure class="t ph h2"><img src="josh.jpg" alt="Josh" width="720" height="720" loading="eager"><figcaption><b>Josh</b><span data-i="role"></span></figcaption></figure>
  <div class="t lab"><small>OPEN LAB 2026・AI BUILD CHALLENGE</small><strong data-i="rank"></strong><span data-i="labWork"></span><br><a href="https://bluegreen-duel.pages.dev/?lang=zh" data-i="play"></a></div>
  <div class="t stat" style="--c:var(--blue)"><strong>3</strong><span data-i="s1"></span></div>
  <div class="t stat" style="--c:var(--teal)"><strong>14</strong><span data-i="s2"></span></div>
  <div class="t stat" style="--c:var(--coral)"><strong>30</strong><span data-i="s3"></span></div>
  <div class="t stat w2" style="--c:var(--violet)"><strong data-i="s4n"></strong><span data-i="s4"></span></div>
- <div class="t stat" style="--c:var(--rose)"><strong>1,800</strong><span data-i="s5"></span></div>
- <div class="t tagt" data-list="tags" data-tag="span"></div>
+ <div class="t stat w2" style="--c:var(--rose)"><strong>1,800</strong><span data-i="s5"></span></div>
+ <div class="t tagt w2" data-list="tags" data-tag="span"></div>
 </div></header>
 
 <section class="sec" id="exp"><div class="wrap">
@@ -212,7 +222,7 @@ footer{padding:28px 0 40px;font-size:14px;color:var(--mute)}
 {
 const I={
 zh:{
-title:"Josh｜法規 × AI 講師作品集",desc:"Josh，醫藥法規事務經理與 AI 講師。Eli Lilly 企業 AI 課程講師、OPEN LAB 2026 AI Build Challenge 第四名，3 款 App 上架 App Store。",
+role:"醫藥法規 × AI 講師",title:"Josh｜法規 × AI 講師作品集",desc:"Josh，醫藥法規事務經理與 AI 講師。Eli Lilly 企業 AI 課程講師、OPEN LAB 2026 AI Build Challenge 第四名，3 款 App 上架 App Store。",
 nExp:"經歷",nWorks:"作品",nCourses:"課程",nInvite:"邀請授課",
 h1a:"把醫藥法規的嚴謹，",h1b:"帶進 AI 教學與實作。",
 intro:"我是 Josh，天義企業法規事務經理。白天處理藥品、食品與化粧品的查驗登記與健保藥價；其餘時間用 Claude Code 自學打造 App 與 AI Agent，並在企業、專業社群與兒童課堂教 AI。",
@@ -258,7 +268,7 @@ works:[
 ln:{store:"App Store 下載",site:"官方網站",web:"網頁版",play:"開始遊戲",open:"開啟網頁",gh:"GitHub"}
 },
 en:{
-title:"Josh | Regulatory Affairs × AI Instructor Portfolio",desc:"Josh — pharmaceutical regulatory affairs manager and AI instructor. Eli Lilly AI trainer, 4th place at OPEN LAB 2026 AI Build Challenge, 3 apps on the App Store.",
+role:"Regulatory Affairs × AI Instructor",title:"Josh | Regulatory Affairs × AI Instructor Portfolio",desc:"Josh — pharmaceutical regulatory affairs manager and AI instructor. Eli Lilly AI trainer, 4th place at OPEN LAB 2026 AI Build Challenge, 3 apps on the App Store.",
 nExp:"Experience",nWorks:"Works",nCourses:"Courses",nInvite:"Invite me",
 h1a:"Bringing the rigor of pharma regulation",h1b:"to AI teaching and building.",
 intro:"I'm Josh, Regulatory Affairs Manager at UIC Group in Taipei. By day I handle drug, food and cosmetic registrations and NHI pricing; the rest of the time I build apps and AI agents with Claude Code and teach AI to companies, professionals and kids.",
@@ -304,7 +314,7 @@ works:[
 ln:{store:"App Store",site:"Website",web:"Web app",play:"Play",open:"Open",gh:"GitHub"}
 },
 ja:{
-title:"Josh｜薬事規制 × AI 講師ポートフォリオ",desc:"Josh — 医薬品の薬事担当マネージャー兼 AI 講師。Eli Lilly 社内 AI 研修講師、OPEN LAB 2026 AI Build Challenge 第4位、App Store にアプリ3本を公開。",
+role:"薬事 × AI 講師",title:"Josh｜薬事規制 × AI 講師ポートフォリオ",desc:"Josh — 医薬品の薬事担当マネージャー兼 AI 講師。Eli Lilly 社内 AI 研修講師、OPEN LAB 2026 AI Build Challenge 第4位、App Store にアプリ3本を公開。",
 nExp:"経歴",nWorks:"作品",nCourses:"講座",nInvite:"講師のご依頼",
 h1a:"医薬品規制の厳密さを、",h1b:"AI の教育と開発へ。",
 intro:"Josh です。台北の UIC Group（天義企業）で薬事担当マネージャーを務めています。本業では医薬品・食品・化粧品の承認申請と薬価交渉を担当し、それ以外の時間は Claude Code でアプリや AI エージェントを独学で開発し、企業・専門家・子ども向けに AI を教えています。",
