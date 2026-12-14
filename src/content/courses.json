@@ -1,0 +1,466 @@
+[
+  {
+    "index": 0,
+    "slug": "in-house-ai-club",
+    "zh": {
+      "title": "企業內部 AI 社課｜12 週 AI 實作課",
+      "summary": "一門在公司內部開設的 12 週 AI 實作課，由 Josh Tsai 與一位同事共同擔任社長，帶領約 28 位同事動手使用 AI 工具。課程自 2026-06-24 起，每週三 18:00–19:00 進行。",
+      "audience": "企業內部同事，約 28 位",
+      "format": "2026-06-24 起，每週三 18:00–19:00；固定課堂節奏為 5＋20＋30＋5 分鐘；分兩期進行：第一期 13 堂，第二期 14 堂",
+      "outcomes": [
+        "能在受限的公司電腦環境下，改用 GitHub Codespaces 實作 Claude Code",
+        "能認識並操作 OpenClaw、Claude Code 與 Cowork 等 AI 工具"
+      ],
+      "outline": [
+        "第一期（13 堂）：以 OpenClaw 為主，融入 Stanford CS146S 內容",
+        "第二期（14 堂）：Claude Code 加 Cowork",
+        "因公司電腦權限受限，Claude Code 改以 GitHub Codespaces 讓學員實作；Cowork 改為示範加作業",
+        "招生素材：可掃 QR code 的簡報，以及以角色「志明」「春嬌」串起 12 週的故事型簡報",
+        "激勵範例：為學員製作午餐抽籤網頁「今天中午吃什麼？」"
+      ],
+      "notes": "這是 Josh Tsai 在企業內部推動 AI 學習的長期實作課程，兩期內容各有側重。"
+    },
+    "en": {
+      "title": "In-House AI Club: A 12-Week Hands-On AI Course",
+      "summary": "A 12-week hands-on AI course run inside a company, co-led by Josh Tsai and a colleague as club presidents, guiding about 28 colleagues to work directly with AI tools. It began on 2026-06-24 and met every Wednesday from 18:00 to 19:00.",
+      "audience": "Colleagues inside the company, about 28 participants",
+      "format": "From 2026-06-24, every Wednesday 18:00-19:00; each session follows a fixed 5 + 20 + 30 + 5 minute rhythm; run in two terms: 13 sessions in the first term and 14 in the second",
+      "outcomes": [
+        "Run Claude Code through GitHub Codespaces when company computer permissions are restricted",
+        "Get to know and operate AI tools such as OpenClaw, Claude Code and Cowork"
+      ],
+      "outline": [
+        "First term (13 sessions): centered on OpenClaw, with content from Stanford CS146S",
+        "Second term (14 sessions): Claude Code plus Cowork",
+        "Because company computer permissions were limited, participants practiced Claude Code in GitHub Codespaces, and Cowork was taught through demonstrations and assignments",
+        "Recruitment materials: a slide deck with a scannable QR code, and a story-style 12-week deck built around two characters, Zhiming and Chunjiao",
+        "Motivation example: a lunch-lottery web page for participants called What to Eat Today"
+      ],
+      "notes": "This is Josh Tsai's long-running practical course for building AI skills inside a company, with a different focus in each term."
+    },
+    "ja": {
+      "title": "社内 AI クラブ｜12 週間の AI 実践講座",
+      "summary": "社内で開講した 12 週間の AI 実践講座で、Josh Tsai が同僚と共同でクラブ代表を務め、約 28 人の同僚と一緒に AI ツールを実際に使いました。2026-06-24 に始まり、毎週水曜 18:00〜19:00 に実施しました。",
+      "audience": "社内の同僚、約 28 人",
+      "format": "2026-06-24 開始、毎週水曜 18:00〜19:00。毎回 5＋20＋30＋5 分の固定の流れで進行。2 期制で、第 1 期は 13 回、第 2 期は 14 回",
+      "outcomes": [
+        "社内 PC の権限が制限されている環境でも、GitHub Codespaces で Claude Code を実習できる",
+        "OpenClaw、Claude Code、Cowork などの AI ツールを知り、操作できる"
+      ],
+      "outline": [
+        "第 1 期（13 回）：OpenClaw を中心に、Stanford CS146S の内容を取り入れた構成",
+        "第 2 期（14 回）：Claude Code と Cowork",
+        "社内 PC の権限制限のため、Claude Code は GitHub Codespaces で実習し、Cowork はデモと課題で実施",
+        "募集用資料：QR コードを読み取れるスライドと、「志明」「春嬌」という 2 人の登場人物で 12 週間をつなぐストーリー型スライド",
+        "モチベーション向上の例：受講者向けのランチ抽選ページ「今天中午吃什麼？」（今日のお昼は何にする？）"
+      ],
+      "notes": "Josh Tsai が社内で AI 学習を進めるために続けている実践講座で、2 期それぞれに重点が異なります。"
+    }
+  },
+  {
+    "index": 1,
+    "slug": "ai-agent-assistant",
+    "zh": {
+      "title": "AI Agent 研究方法｜打造分擔工作的 AI 助手",
+      "summary": "這是一堂小班制課程，教學員設立協助工作的 AI Agent 群組，降低工作負荷。目標是讓一個人也能擁有公司規模的產出能力。",
+      "audience": "在職人士與一人公司",
+      "format": "2026-12-06 開課，小班制，5 位學員",
+      "outcomes": [
+        "能盤點自己的工作中哪些可以交給 AI Agent",
+        "能為 Agent 設計角色、工具與流程",
+        "能設定地端 Agent「Hermes Agent」與雲端 Agent「Grok Bot」",
+        "能建立多 Agent 交互協作的群組，分工處理多項任務"
+      ],
+      "outline": [
+        "盤點可交給 AI Agent 的工作",
+        "設計 Agent 的角色、工具與流程",
+        "設定地端 Agent「Hermes Agent」與雲端 Agent「Grok Bot」",
+        "建立多 Agent 交互協作群組，分工處理多項任務",
+        "現場建立並調整自己的工作助手"
+      ],
+      "notes": "本課程是 2026-10-17「當 AI 成為您的研究夥伴」課程的續集，由該課程學員反應良好後受邀開設。"
+    },
+    "en": {
+      "title": "AI Agent Research Methods: Build AI Assistants That Share Your Workload",
+      "summary": "A small-class course that teaches participants to set up a group of AI agents that help with their work and lighten their workload. The goal is for one person to operate with the capacity of a company.",
+      "audience": "Working professionals and one-person companies",
+      "format": "Held on 2026-12-06; small class with 5 participants",
+      "outcomes": [
+        "Identify which parts of their own work can be handed to AI agents",
+        "Design roles, tools and workflows for agents",
+        "Set up the local agent Hermes Agent and the cloud agent Grok Bot",
+        "Build a group of agents that collaborate and divide up multiple tasks"
+      ],
+      "outline": [
+        "Take stock of the work that can be handed to AI agents",
+        "Design each agent's role, tools and workflow",
+        "Set up the local agent Hermes Agent and the cloud agent Grok Bot",
+        "Build a multi-agent group that collaborates and splits multiple tasks",
+        "Build and adjust your own work assistant live in class"
+      ],
+      "notes": "This course is the sequel to the 2026-10-17 session When AI Becomes Your Research Partner, and was offered by invitation after participants responded well to that course."
+    },
+    "ja": {
+      "title": "AI エージェント研究法｜仕事を分担する AI アシスタントをつくる",
+      "summary": "仕事を手伝う AI エージェントのグループを立ち上げ、作業負荷を減らす方法を学ぶ少人数制の講座です。一人でも会社規模の力を持てるようになることを目標にしています。",
+      "audience": "社会人、一人会社の経営者",
+      "format": "2026-12-06 開講、少人数制、受講者 5 人",
+      "outcomes": [
+        "自分の業務のうち、AI エージェントに任せられるものを洗い出せる",
+        "エージェントの役割・ツール・フローを設計できる",
+        "ローカルエージェント「Hermes Agent」とクラウドエージェント「Grok Bot」を設定できる",
+        "複数のエージェントが連携し、複数のタスクを分担するグループを構築できる"
+      ],
+      "outline": [
+        "AI エージェントに任せられる業務の洗い出し",
+        "エージェントの役割・ツール・フローの設計",
+        "ローカルの Hermes Agent とクラウドの Grok Bot の設定",
+        "複数エージェントが連携してタスクを分担するグループの構築",
+        "その場で自分用の業務アシスタントを作成・調整"
+      ],
+      "notes": "2026-10-17 の「AI が研究パートナーになるとき」講座の続編です。前回の受講者の反応が良かったことから、依頼を受けて開講しました。"
+    }
+  },
+  {
+    "index": 2,
+    "slug": "eli-lilly-smart-workflow",
+    "zh": {
+      "title": "Eli Lilly｜打造你的智慧工作流：評估流程自動化及生成式 AI 運用",
+      "summary": "這是為 Eli Lilly 業務與研究團隊開設的 60 分鐘課程，說明 AI Agent 與傳統 AI 的差異，並比較 Power Automate 與 n8n 兩種自動化工具。課程包含實作示範與 10 分鐘的動手做。",
+      "audience": "Eli Lilly 業務與研究團隊",
+      "format": "2025-06-27 18:30–19:30，60 分鐘",
+      "outcomes": [
+        "能說明 AI Agent 與 ChatGPT 類傳統 AI 的差異：一問一答與自主多步驟",
+        "能說出 AI Agent 的四大能力：自主性、感知、決策、學習",
+        "能比較 Power Automate 與 n8n，並依需求選擇工具",
+        "能用一個觸發條件、一個條件判斷、一個執行動作，組出簡單的自動化流程"
+      ],
+      "outline": [
+        "破冰調查與小組討論",
+        "認識 AI Agent：與 ChatGPT 類傳統 AI 的差異（一問一答 vs 自主多步驟），以及四大能力（自主性、感知、決策、學習）",
+        "生活與商業中的 AI Agent 實例與腦力激盪",
+        "Power Automate 與 n8n 比較與選擇指南，並實作示範：新郵件自動分類並以 Teams 通知；n8n 每日同步 CRM 資料",
+        "10 分鐘動手做：一個觸發條件＋一個條件判斷＋一個執行動作",
+        "學員分享自動化需求（現況、痛點、構想、效益），講師評估可行性與工具",
+        "課後問卷"
+      ],
+      "notes": "Josh Tsai 曾為 Eli Lilly 開設三門課，本課為其中最新一門，另兩門為 NotebookLM 課程與 AI 影音課程。"
+    },
+    "en": {
+      "title": "Eli Lilly: Build Your Smart Workflow, Evaluating Process Automation and Generative AI",
+      "summary": "A 60-minute course for Eli Lilly's sales and research teams that explains how AI agents differ from traditional AI and compares two automation tools, Power Automate and n8n. It includes live demonstrations and a 10-minute hands-on exercise.",
+      "audience": "Eli Lilly sales and research teams",
+      "format": "2025-06-27, 18:30-19:30 (60 minutes)",
+      "outcomes": [
+        "Explain how an AI agent differs from traditional ChatGPT-style AI: question-and-answer versus autonomous multi-step work",
+        "Name the four capabilities of an AI agent: autonomy, perception, decision-making and learning",
+        "Compare Power Automate and n8n and choose a tool to fit a need",
+        "Assemble a simple automation from one trigger, one condition and one action"
+      ],
+      "outline": [
+        "Icebreaker survey and group discussion",
+        "Getting to know AI agents: how they differ from ChatGPT-style traditional AI (question-and-answer versus autonomous multi-step work) and their four capabilities (autonomy, perception, decision-making, learning)",
+        "Examples of AI agents in daily life and business, and brainstorming",
+        "Power Automate versus n8n comparison and selection guide, with live demos: new emails automatically classified and announced through Teams; n8n syncing CRM data every day",
+        "10-minute hands-on exercise: one trigger, one condition and one action",
+        "Participants share their automation needs (current situation, pain points, ideas, benefits), and the instructor assesses feasibility and tools",
+        "Post-course survey"
+      ],
+      "notes": "Josh Tsai has taught three courses for Eli Lilly; this is the most recent of them, after the NotebookLM course and the AI video course."
+    },
+    "ja": {
+      "title": "Eli Lilly｜スマートワークフローをつくる：業務自動化と生成 AI 活用の検討",
+      "summary": "Eli Lilly の営業・研究チーム向けに行った 60 分の講座で、AI エージェントと従来型 AI の違いを説明し、自動化ツールの Power Automate と n8n を比較しました。実演と 10 分間のハンズオンを含みます。",
+      "audience": "Eli Lilly の営業・研究チーム",
+      "format": "2025-06-27 18:30〜19:30（60 分）",
+      "outcomes": [
+        "AI エージェントと ChatGPT のような従来型 AI の違い（一問一答と自律的な多段階処理）を説明できる",
+        "AI エージェントの 4 つの能力（自律性、知覚、意思決定、学習）を挙げられる",
+        "Power Automate と n8n を比較し、目的に合わせて選べる",
+        "トリガー 1 つ、条件分岐 1 つ、アクション 1 つで簡単な自動化フローを組み立てられる"
+      ],
+      "outline": [
+        "アイスブレイクのアンケートとグループディスカッション",
+        "AI エージェントを知る：ChatGPT のような従来型 AI との違い（一問一答と自律的な多段階処理）と、4 つの能力（自律性、知覚、意思決定、学習）",
+        "生活やビジネスにおける AI エージェントの事例とブレインストーミング",
+        "Power Automate と n8n の比較・選び方ガイドと実演：新着メールの自動分類と Teams への通知、n8n による CRM データの毎日の同期",
+        "10 分間のハンズオン：トリガー 1 つ＋条件分岐 1 つ＋アクション 1 つ",
+        "受講者が自動化のニーズ（現状、課題、アイデア、効果）を共有し、講師が実現可能性とツールを評価",
+        "講座後のアンケート"
+      ],
+      "notes": "Josh Tsai は Eli Lilly で 3 つの講座を担当しており、本講座はその中で最も新しいものです（ほかは NotebookLM 講座と AI 動画講座）。"
+    }
+  },
+  {
+    "index": 3,
+    "slug": "eli-lilly-notebooklm",
+    "zh": {
+      "title": "Eli Lilly｜NotebookLM 課程",
+      "summary": "這是 2024-12-09 為 Eli Lilly 開設的課程，主題是以 NotebookLM 進行 AI 輔助的論文研究方法。",
+      "format": "2024-12-09",
+      "outcomes": [
+        "能認識如何以 NotebookLM 輔助論文研究"
+      ],
+      "notes": "這是 Josh Tsai 為 Eli Lilly 開設的第二門課，接在 AI 影音課程之後，之後另有智慧工作流課程。"
+    },
+    "en": {
+      "title": "Eli Lilly: NotebookLM Course",
+      "summary": "A course held for Eli Lilly on 2024-12-09 on AI-assisted research methods for academic papers using NotebookLM.",
+      "format": "2024-12-09",
+      "outcomes": [
+        "Understand how NotebookLM can support research on academic papers"
+      ],
+      "notes": "This was the second course Josh Tsai taught for Eli Lilly, after the AI video course and before the smart-workflow course."
+    },
+    "ja": {
+      "title": "Eli Lilly｜NotebookLM 講座",
+      "summary": "2024-12-09 に Eli Lilly 向けに行った講座で、NotebookLM を使った AI 支援による論文リサーチの方法をテーマにしました。",
+      "format": "2024-12-09",
+      "outcomes": [
+        "NotebookLM を論文リサーチに活用する方法を理解できる"
+      ],
+      "notes": "Josh Tsai が Eli Lilly で担当した 2 つ目の講座で、AI 動画講座の後、スマートワークフロー講座の前に行いました。"
+    }
+  },
+  {
+    "index": 4,
+    "slug": "eli-lilly-ai-video",
+    "zh": {
+      "title": "Eli Lilly｜AI 影音課程",
+      "summary": "這是 2024-10-28 為 Eli Lilly 開設的 1 小時實作課，以動畫電影預告片為題，示範如何結合多種 AI 工具完成影音作品。",
+      "format": "2024-10-28，1 小時實作課",
+      "outcomes": [
+        "能用 ChatGPT、Claude 協助撰寫劇本",
+        "能用 MidJourney 生成畫面、Suno 生成配樂",
+        "能用 Canva、Clipchamp 剪輯整合並展示成果"
+      ],
+      "outline": [
+        "以 ChatGPT、Claude 撰寫劇本",
+        "以 MidJourney 生成畫面",
+        "以 Suno 生成配樂",
+        "以 Canva、Clipchamp 剪輯整合並展示成果"
+      ],
+      "notes": "這是 Josh Tsai 為 Eli Lilly 開設的第一門課。"
+    },
+    "en": {
+      "title": "Eli Lilly: AI Video Course",
+      "summary": "A one-hour hands-on course held for Eli Lilly on 2024-10-28. Using an animated movie trailer as the project, it showed how to combine several AI tools to produce a video piece.",
+      "format": "2024-10-28, one-hour hands-on session",
+      "outcomes": [
+        "Use ChatGPT and Claude to help write a script",
+        "Generate visuals with MidJourney and a music track with Suno",
+        "Edit and combine the pieces in Canva and Clipchamp and present the result"
+      ],
+      "outline": [
+        "Write the script with ChatGPT and Claude",
+        "Generate the visuals with MidJourney",
+        "Generate the soundtrack with Suno",
+        "Edit and combine everything in Canva and Clipchamp, then present the result"
+      ],
+      "notes": "This was the first course Josh Tsai taught for Eli Lilly."
+    },
+    "ja": {
+      "title": "Eli Lilly｜AI 動画講座",
+      "summary": "2024-10-28 に Eli Lilly 向けに行った 1 時間の実践講座です。アニメーション映画の予告編を題材に、複数の AI ツールを組み合わせて動画作品を作る方法を紹介しました。",
+      "format": "2024-10-28、1 時間の実践講座",
+      "outcomes": [
+        "ChatGPT と Claude を使って脚本づくりを支援してもらえる",
+        "MidJourney で映像を、Suno で音楽を生成できる",
+        "Canva と Clipchamp で編集・統合し、成果を発表できる"
+      ],
+      "outline": [
+        "ChatGPT と Claude で脚本を作成",
+        "MidJourney で映像を生成",
+        "Suno で音楽を生成",
+        "Canva と Clipchamp で編集・統合し、成果を発表"
+      ],
+      "notes": "Josh Tsai が Eli Lilly で最初に担当した講座です。"
+    }
+  },
+  {
+    "index": 5,
+    "slug": "ai-research-partner",
+    "zh": {
+      "title": "AI 互動交流會｜當 AI 成為您的研究夥伴",
+      "summary": "這是一場 3.5 小時的 AI 互動交流會，以 Living Research 八步循環為主軸，搭配現場 Demo 與實作，說明如何讓 AI 成為研究夥伴。",
+      "audience": "具藥學博士班訓練背景的在職專業人士",
+      "format": "2026-10-17 09:00–12:30，約 8 位學員，現場 Demo 與實作",
+      "outcomes": [
+        "能說出 Living Research 八步循環的各個步驟",
+        "能在現場 Demo 與實作中，練習以 AI 協助研究工作"
+      ],
+      "outline": [
+        "Ask（提問）",
+        "Define（定義）",
+        "Research（研究）",
+        "Verify（查證）",
+        "Remember（記錄）",
+        "Monitor（監測）",
+        "Update（更新）",
+        "Repeat（重複）",
+        "現場 Demo 與實作"
+      ],
+      "notes": "學員反應良好，Josh Tsai 因此受邀於 2026-12-06 開設續集「AI Agent 研究方法｜打造分擔工作的 AI 助手」。"
+    },
+    "en": {
+      "title": "AI Interactive Workshop: When AI Becomes Your Research Partner",
+      "summary": "A 3.5-hour interactive AI workshop built around the eight-step Living Research loop, with live demos and hands-on practice on how AI can serve as a research partner.",
+      "audience": "Working professionals with pharmacy doctoral-level training",
+      "format": "2026-10-17, 09:00-12:30; about 8 participants; live demos and hands-on practice",
+      "outcomes": [
+        "Name each step of the eight-step Living Research loop",
+        "Practice using AI to support research work through live demos and exercises"
+      ],
+      "outline": [
+        "Ask",
+        "Define",
+        "Research",
+        "Verify",
+        "Remember",
+        "Monitor",
+        "Update",
+        "Repeat",
+        "Live demos and hands-on practice"
+      ],
+      "notes": "Participants responded well, and Josh Tsai was invited to teach the sequel, AI Agent Research Methods: Build AI Assistants That Share Your Workload, on 2026-12-06."
+    },
+    "ja": {
+      "title": "AI 交流ワークショップ｜AI があなたの研究パートナーになるとき",
+      "summary": "Living Research の 8 ステップのサイクルを軸にした 3.5 時間の AI 交流ワークショップです。デモと実習を通じて、AI を研究パートナーとして活用する方法を紹介しました。",
+      "audience": "薬学博士課程相当のトレーニングを受けた社会人",
+      "format": "2026-10-17 09:00〜12:30、受講者は約 8 人、デモと実習あり",
+      "outcomes": [
+        "Living Research の 8 ステップを順に説明できる",
+        "デモと実習を通じて、AI を研究作業に活用する練習ができる"
+      ],
+      "outline": [
+        "Ask（問い）",
+        "Define（定義）",
+        "Research（調査）",
+        "Verify（検証）",
+        "Remember（記録）",
+        "Monitor（モニタリング）",
+        "Update（更新）",
+        "Repeat（繰り返し）",
+        "デモと実習"
+      ],
+      "notes": "受講者の反応が良く、Josh Tsai は 2026-12-06 に続編「AI エージェント研究法｜仕事を分担する AI アシスタントをつくる」の開講を依頼されました。"
+    }
+  },
+  {
+    "index": 6,
+    "slug": "kids-ai-creation",
+    "zh": {
+      "title": "國小學童 AI 創作課｜12 週教案",
+      "summary": "一套給 6–12 歲孩子的 12 週 AI 創作教案，讓孩子做出自己的小程式、小工具、小遊戲與小影片，並讓 AI 程式「動起來」。課程於補習班開設，筆電與 AI 帳號由補習班提供。",
+      "audience": "6–12 歲孩子，分基礎班與進階班",
+      "format": "12 週教案；於補習班開設，筆電與 AI 帳號由補習班提供",
+      "outcomes": [
+        "做出自己的小程式、小工具、小遊戲、小影片",
+        "讓 AI 程式動起來，並連接外部 MCP 進行創作",
+        "實際體驗安裝 MCP（如 Blender MCP）"
+      ],
+      "outline": [
+        "讓孩子做出自己的小程式、小工具、小遊戲、小影片",
+        "讓 AI 程式「動起來」",
+        "連接外部 MCP 創作",
+        "實際安裝 MCP（如 Blender MCP）：基礎班由老師預先安裝、孩子完成關鍵步驟；進階班從零開始安裝"
+      ],
+      "notes": "基礎班與進階班的差別在於 MCP 安裝的參與程度。"
+    },
+    "en": {
+      "title": "AI Creation Course for Elementary School Children: A 12-Week Curriculum",
+      "summary": "A 12-week curriculum for children aged 6 to 12 in which kids make their own small programs, tools, games and videos and bring AI programs to life. It runs at a cram school, which provides the laptops and AI accounts.",
+      "audience": "Children aged 6 to 12, in a basic class and an advanced class",
+      "format": "12-week curriculum; held at a cram school, which provides laptops and AI accounts",
+      "outcomes": [
+        "Make their own small programs, tools, games and videos",
+        "Bring AI programs to life and connect to external MCP tools to create",
+        "Experience installing an MCP, such as Blender MCP, in practice"
+      ],
+      "outline": [
+        "Children make their own small programs, tools, games and videos",
+        "Bring AI programs to life",
+        "Create by connecting external MCP tools",
+        "Install an MCP in practice (for example Blender MCP): in the basic class the teacher pre-installs it and the children complete the key steps; in the advanced class they install it from scratch"
+      ],
+      "notes": "The two classes differ in how much of the MCP installation the children do themselves."
+    },
+    "ja": {
+      "title": "小学生向け AI 創作講座｜12 週間カリキュラム",
+      "summary": "6〜12 歳の子ども向けの 12 週間の AI 創作カリキュラムです。自分だけの小さなプログラム、ツール、ゲーム、動画を作り、AI プログラムを「動かす」体験をします。学習塾で開講し、ノート PC と AI アカウントは学習塾が用意します。",
+      "audience": "6〜12 歳の子ども（基礎クラスと上級クラス）",
+      "format": "12 週間のカリキュラム。学習塾で開講し、ノート PC と AI アカウントは学習塾が提供",
+      "outcomes": [
+        "自分の小さなプログラム、ツール、ゲーム、動画を作れる",
+        "AI プログラムを動かし、外部の MCP につないで創作できる",
+        "MCP（Blender MCP など）のインストールを実際に体験できる"
+      ],
+      "outline": [
+        "自分の小さなプログラム、ツール、ゲーム、動画を作る",
+        "AI プログラムを「動かす」",
+        "外部の MCP につないで創作する",
+        "MCP（Blender MCP など）を実際にインストール：基礎クラスは先生が事前に設定し、子どもが重要なステップを担当。上級クラスはゼロからインストール"
+      ],
+      "notes": "基礎クラスと上級クラスの違いは、MCP のインストールに子ども自身がどこまで取り組むかです。"
+    }
+  },
+  {
+    "index": 7,
+    "slug": "health-ad-regulation",
+    "zh": {
+      "title": "衛生廣告法規教育訓練",
+      "summary": "一門給業務與行銷新人的教育訓練，整理藥品、食品、化粧品廣告規範重點與常見違規，並說明銷輔品授權流程，最後以考試驗收。教材為 2026 年版簡報與考試卷。",
+      "audience": "業務與行銷新人",
+      "format": "2026 年版簡報與考試卷，課後以考試驗收",
+      "outcomes": [
+        "能說出藥品、食品、化粧品廣告規範的重點",
+        "能辨識常見的違規廣告樣態",
+        "能了解銷輔品授權的流程"
+      ],
+      "outline": [
+        "藥品、食品、化粧品廣告規範重點",
+        "常見違規",
+        "銷輔品授權流程",
+        "考試驗收"
+      ],
+      "notes": "內容結合 Josh Tsai 在醫藥法規領域的實務背景。"
+    },
+    "en": {
+      "title": "Health Advertising Regulation Training",
+      "summary": "A training course for new sales and marketing staff covering the key points of drug, food and cosmetic advertising rules, common violations, and the authorization process for sales-support materials, ending with an exam. The materials are the 2026 slide deck and exam paper.",
+      "audience": "New sales and marketing staff",
+      "format": "2026 edition slide deck and exam paper, with an exam to confirm understanding",
+      "outcomes": [
+        "State the key points of advertising rules for drugs, foods and cosmetics",
+        "Recognize common types of violating advertisements",
+        "Understand the authorization process for sales-support materials"
+      ],
+      "outline": [
+        "Key points of advertising rules for drugs, foods and cosmetics",
+        "Common violations",
+        "Authorization process for sales-support materials",
+        "Exam to confirm understanding"
+      ],
+      "notes": "The content draws on Josh Tsai's practical background in pharmaceutical regulation."
+    },
+    "ja": {
+      "title": "衛生広告規制の教育研修",
+      "summary": "営業・マーケティングの新人向けの研修で、医薬品・食品・化粧品の広告規制の要点、よくある違反、販促・営業支援資材の承認（授権）プロセスを整理し、最後に試験で理解度を確認します。教材は 2026 年版のスライドと試験問題です。",
+      "audience": "営業・マーケティングの新人",
+      "format": "2026 年版スライドと試験問題、試験による理解度確認",
+      "outcomes": [
+        "医薬品・食品・化粧品の広告規制の要点を説明できる",
+        "よくある違反広告のパターンを見分けられる",
+        "販促・営業支援資材の承認プロセスを理解できる"
+      ],
+      "outline": [
+        "医薬品・食品・化粧品の広告規制の要点",
+        "よくある違反",
+        "販促・営業支援資材の承認プロセス",
+        "試験による理解度確認"
+      ],
+      "notes": "Josh Tsai の医薬品規制分野での実務経験を踏まえた内容です。"
+    }
+  }
+]

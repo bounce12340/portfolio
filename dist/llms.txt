@@ -1,0 +1,48 @@
+# Josh Tsai
+
+> Josh Tsai（App Store 開發者名稱：Chung-Hsu Tsai），臺北的外商醫藥法規經理、自學開發者與 AI 講師。提供 AI Agent、Claude Code／Cowork 工作流、AI 輔助文獻與法規研究、兒童 AI 創作課與醫藥衛生廣告法規授課，3 款 App 上架 App Store，OPEN LAB 2026 AI Build Challenge 第四名。
+> English: Josh Tsai is a Pharmaceutical Regulatory Affairs Manager at a multinational company in Taipei, a self-taught developer and AI instructor. He teaches AI agents, Claude Code/Cowork workflows, AI-assisted research and kids' AI courses; 3 apps on the App Store; 4th place at OPEN LAB 2026 AI Build Challenge.
+
+## About
+- 職稱：外商醫藥法規經理，臺北（Pharmaceutical Regulatory Affairs Manager at a multinational company, Taipei）
+- 本業：TFDA 藥品、醫療器材、膠囊錠狀食品查驗登記；化粧品 PIF 合規；全民健保藥品價格協議；以色列、歐洲、日本原廠在臺法規窗口；熟悉 ICH、CODEX、EU SCCS
+- 自學開發者，以 Claude Code 等 AI 工具開發；自建並開源約 14 個網站、約 30 支程式
+- 證照：經濟部 iPAS AI 應用規劃師（初級）
+- 獲獎：AI 郵報年會 OPEN LAB 2026 AI Build Challenge 第四名（作品：藍綠攻防戰）
+- 開源：2026-08 起參與 future-agi/future-agi
+- 自媒體：Threads 約 1,800 位追蹤者、Instagram，主題 AI 與一人公司
+- 常用工具：Claude Code、Cowork、OpenClaw、Hermes Agent、MCP、SKILL.md、Prompt 框架、Gemini／ADK、Cloudflare
+- 授課主題：AI Agent 入門到實作、Claude Code／Cowork 工作流、AI 輔助文獻與法規研究、兒童 AI 創作課、醫藥衛生廣告法規；可依單位需求客製內容與時數，實體或線上皆可
+- Languages: [繁體中文](https://joshtsai-portfolio.contextneedle.com/) / [English](https://joshtsai-portfolio.contextneedle.com/en/) / [日本語](https://joshtsai-portfolio.contextneedle.com/ja/)
+
+## Courses 課程
+- [企業內部 AI 社課｜12 週 AI 實作課](https://joshtsai-portfolio.contextneedle.com/courses/in-house-ai-club/): 一門在公司內部開設的 12 週 AI 實作課，由 Josh Tsai 與一位同事共同擔任社長，帶領約 28 位同事動手使用 AI 工具。課程自 2026-06-24 起，每週三 18:00–19:00 進行。（2026-06 起、每週三 18:00–19:00、約 28 位學員；In-House AI Club: A 12-Week Hands-On AI Course）
+- [AI Agent 研究方法｜打造分擔工作的 AI 助手](https://joshtsai-portfolio.contextneedle.com/courses/ai-agent-assistant/): 這是一堂小班制課程，教學員設立協助工作的 AI Agent 群組，降低工作負荷。目標是讓一個人也能擁有公司規模的產出能力。（2026-12-06、小班制、5 位學員；AI Agent Research Methods: Build AI Assistants That Share Your Workload）
+- [Eli Lilly｜打造你的智慧工作流：評估流程自動化及生成式 AI 運用](https://joshtsai-portfolio.contextneedle.com/courses/eli-lilly-smart-workflow/): 這是為 Eli Lilly 業務與研究團隊開設的 60 分鐘課程，說明 AI Agent 與傳統 AI 的差異，並比較 Power Automate 與 n8n 兩種自動化工具。課程包含實作示範與 10 分鐘的動手做。（2025-06-27、18:30–19:30、業務與研究團隊；Eli Lilly: Build Your Smart Workflow, Evaluating Process Automation and Generative AI）
+- [Eli Lilly｜NotebookLM 課程](https://joshtsai-portfolio.contextneedle.com/courses/eli-lilly-notebooklm/): 這是 2024-12-09 為 Eli Lilly 開設的課程，主題是以 NotebookLM 進行 AI 輔助的論文研究方法。（2024-12-09、企業授課；Eli Lilly: NotebookLM Course）
+- [Eli Lilly｜AI 影音課程](https://joshtsai-portfolio.contextneedle.com/courses/eli-lilly-ai-video/): 這是 2024-10-28 為 Eli Lilly 開設的 1 小時實作課，以動畫電影預告片為題，示範如何結合多種 AI 工具完成影音作品。（2024-10-28、1 小時實作課；Eli Lilly: AI Video Course）
+- [AI 互動交流會｜當 AI 成為您的研究夥伴](https://joshtsai-portfolio.contextneedle.com/courses/ai-research-partner/): 這是一場 3.5 小時的 AI 互動交流會，以 Living Research 八步循環為主軸，搭配現場 Demo 與實作，說明如何讓 AI 成為研究夥伴。（2026-10-17、半日 3.5 小時、約 8 位學員；AI Interactive Workshop: When AI Becomes Your Research Partner）
+- [國小學童 AI 創作課｜12 週教案](https://joshtsai-portfolio.contextneedle.com/courses/kids-ai-creation/): 一套給 6–12 歲孩子的 12 週 AI 創作教案，讓孩子做出自己的小程式、小工具、小遊戲與小影片，並讓 AI 程式「動起來」。課程於補習班開設，筆電與 AI 帳號由補習班提供。（6–12 歲、基礎班＋進階班；AI Creation Course for Elementary School Children: A 12-Week Curriculum）
+- [衛生廣告法規教育訓練](https://joshtsai-portfolio.contextneedle.com/courses/health-ad-regulation/): 一門給業務與行銷新人的教育訓練，整理藥品、食品、化粧品廣告規範重點與常見違規，並說明銷輔品授權流程，最後以考試驗收。教材為 2026 年版簡報與考試卷。（業務／行銷新人、2026 年版；Health Advertising Regulation Training）
+
+## Works 作品
+- [聲音小花園 Phonics Playgarden](https://apps.apple.com/tw/app/%E8%81%B2%E9%9F%B3%E5%B0%8F%E8%8A%B1%E5%9C%92/id6839877305): 給 3–6 歲親子一起玩的英文自然發音 App，含原創教材與互動設計，已在 App Store 上架，並同步推出網站版。（App Store・v1.0） [Website](https://phonicsplaygarden.com) [GitHub](https://github.com/bounce12340/phonics-playgarden-ipad)
+- [小小財經日報](https://apps.apple.com/tw/app/%E5%B0%8F%E5%B0%8F%E8%B2%A1%E7%B6%93%E6%97%A5%E5%A0%B1/id6839541230): 寫給孩子看的每日財經新聞，iOS App 已上架 App Store；網站版串接 Paddle 金流，正式開放月訂閱。（App Store・v1.3） [Website](https://kiddiefinancedaily.com) [GitHub](https://github.com/bounce12340/kiddiefinance)
+- [工作排程系統 workschedule](https://apps.apple.com/tw/app/workschedule/id6812580873): 管理工作、會議與循環作業的排程系統，含月曆、甘特圖與跨帳號分享；單一 HTML 檔、零依賴，部署到 Cloudflare Workers＋D1 即可多人跨裝置同步。提供 MCP 介面，讓 AI Agent 認領任務、寫交接筆記；每筆修改都能一鍵復原，也可設成「先審核再生效」。（iOS 1.4.0・macOS 1.4.1） [Web app](https://work-schedule.bounceto12340.workers.dev/) [GitHub](https://github.com/bounce12340/work-schedule)
+- [藍綠攻防戰](https://bluegreen-duel.pages.dev/?lang=zh): 1v1 政治諷刺卡牌對戰遊戲，參加 AI 郵報年會 OPEN LAB 2026 AI Build Challenge，獲得第四名。（OPEN LAB 2026 第四名） 
+- 艾爾水晶 Project Brain: 自建的專案管理系統，提供 MCP 介面讓 AI Agent 直接寫入進度與排程，自動產生月報與儀表板。下一步規劃為多企業版本。（企業內部使用中）
+- [HR 人資系統](https://github.com/bounce12340/hr-system): 以 Cloudflare Workers、Pages 與 D1 打造的內部人資系統，含教育訓練排課、證照與訓練矩陣，以及招募流程狀態機，介面全繁體中文。（開源） 
+- Hermes 多代理人遙控: 家中電腦運行 Hermes Agent 作為總管，下轄法規、工程、行政子代理人，以 Discord 從手機派工；另有專門產生新代理人的 Dr Eggbot。（開發中）
+- [AI Usage Monitor](https://github.com/bounce12340/ai-usage-monitor): 常駐最上層的 Windows 小工具，即時顯示 Claude Code 與 Codex 用量。（開源） 
+- [AK Threads Booster](https://github.com/bounce12340/ak-threads-booster): Threads 貼文優化技能的擴充版，加入 Instagram 圖文與 Reels 審閱。（開源） 
+- [今天中午吃什麼？午餐抽籤](https://bounce12340.github.io/lunch-lottery/): 為 AI 社課學員做的激勵範例：幾分鐘內用 AI 做出全公司都在用的午餐抽籤網頁。（上線） 
+
+## Articles 文章
+- [12 週企業內部 AI 社課：帶約 28 位同事動手用 AI](https://joshtsai-portfolio.contextneedle.com/articles/in-house-ai-club-12-weeks/): Josh Tsai 說明 12 週企業內部 AI 社課的做法：每週三 18:00–19:00、固定 5＋20＋30＋5 分鐘節奏、兩期內容，以及以 GitHub Codespaces 解決電腦權限限制。
+- [醫藥法規背景為什麼適合搭配 AI Agent](https://joshtsai-portfolio.contextneedle.com/articles/regulatory-affairs-meets-ai-agents/): 外商醫藥法規經理 Josh Tsai 說明，為什麼法規工作的查證習慣適合搭配 AI Agent：Living Research 八步循環、多 Agent 分工，以及支援 MCP 的專案與排程系統。
+
+## Contact 聯絡
+- Email: bounceto12340@gmail.com
+- GitHub: https://github.com/bounce12340
+- Instagram: https://www.instagram.com/bounce12340/
+- Website: https://joshtsai-portfolio.contextneedle.com/

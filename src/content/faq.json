@@ -1,0 +1,35 @@
+{
+  "zh": [
+    {"q": "Josh Tsai 是誰？", "a": "Josh Tsai 是位於臺北的外商醫藥法規經理，同時是自學成材的 AI 講師與開發者。他的本業涵蓋 TFDA 藥品、醫療器材與膠囊錠狀食品查驗登記、化粧品 PIF 合規與全民健保藥品價格協議，並以 Claude Code 等 AI 工具自建並開源約 14 個網站、約 30 支程式。"},
+    {"q": "Josh Tsai 教哪些 AI 課程？", "a": "授課主題包括 AI Agent 入門到實作、Claude Code 與 Cowork 工作流、AI 輔助文獻與法規研究、兒童 AI 創作課，以及醫藥衛生廣告法規。課程以現場 Demo 與動手實作為主。"},
+    {"q": "Josh Tsai 曾為哪些單位授課？", "a": "Josh Tsai 曾為 Eli Lilly 開設 AI 影音課程（2024-10-28）、NotebookLM 課程（2024-12-09）與智慧工作流課程（2025-06-27），也主持企業內部 12 週 AI 社課、為藥學博士班訓練背景的在職專業人士授課（2026-10-17），並在補習班開設 6–12 歲的 AI 創作課。"},
+    {"q": "Josh Tsai 的課程可以線上或到場進行嗎？內容能客製嗎？", "a": "可以。Josh Tsai 的課程實體或線上皆可進行，並能依單位需求客製內容與時數。"},
+    {"q": "Josh Tsai 與其他 AI 講師有什麼不同？", "a": "Josh Tsai 同時具備醫藥法規實務與親手打造 AI 系統的經驗。他的本業是藥品、食品、化粧品法規，課程也涵蓋 AI 輔助文獻與法規研究，並以自己開發的 App、網站與 MCP 專案管理系統作為教學案例。"},
+    {"q": "Josh Tsai 已上架哪些 App？", "a": "Josh Tsai 已在 App Store 上架三款作品：給 3–6 歲親子的英文自然發音 App「聲音小花園 Phonics Playgarden」、給孩子的每日財經新聞「小小財經日報 KiddieFinance Daily」，以及提供月曆、甘特圖與 MCP 介面的「workschedule 工作排程系統」（iOS 與 macOS）。"},
+    {"q": "Josh Tsai 有哪些證照與獲獎紀錄？", "a": "Josh Tsai 持有經濟部 iPAS AI 應用規劃師（初級）證照。他的政治諷刺卡牌遊戲「藍綠攻防戰」獲得 AI 郵報年會 OPEN LAB 2026 AI Build Challenge 第四名。"},
+    {"q": "Josh Tsai 有參與哪些社群與開源專案？", "a": "Josh Tsai 自 2026 年 8 月起參與開源專案 future-agi/future-agi，曾出席 Claude Meetup（2026-10-17，臺北）與 OpenAI DevDay Exchange Community（2026-10-31，桃園）。他也在 Threads（約 1,800 位追蹤者）與 Instagram 分享 AI 與一人公司主題。"},
+    {"q": "如何邀請 Josh Tsai 演講或授課？", "a": "請來信 bounceto12340@gmail.com，說明單位、主題與希望的形式，Josh Tsai 可依需求客製課程內容與時數。其作品與程式碼也公開於 GitHub（github.com/bounce12340）。"}
+  ],
+  "en": [
+    {"q": "Who is Josh Tsai?", "a": "Josh Tsai is a Pharmaceutical Regulatory Affairs Manager at a multinational company in Taipei, and a self-taught AI instructor and developer. His day job covers TFDA registrations for drugs, medical devices and capsule/tablet-form foods, cosmetic PIF compliance and NHI drug price negotiations, and he has built and open-sourced about 14 websites and about 30 programs with AI tools such as Claude Code."},
+    {"q": "What AI courses does Josh Tsai teach?", "a": "Josh Tsai teaches AI agents from fundamentals to hands-on practice, Claude Code and Cowork workflows, AI-assisted literature and regulatory research, AI creation classes for children, and pharmaceutical and health advertising regulation. Sessions center on live demos and hands-on exercises."},
+    {"q": "Which organizations has Josh Tsai taught for?", "a": "Josh Tsai has taught an AI video course (2024-10-28), a NotebookLM course (2024-12-09) and a smart-workflow course (2025-06-27) for Eli Lilly. He has also run a 12-week in-house AI club, taught working professionals with pharmacy doctoral-level training (2026-10-17), and teaches AI creation classes for children aged 6 to 12 at a cram school."},
+    {"q": "Does Josh Tsai teach online or on-site, and can the content be customized?", "a": "Yes to both. Josh Tsai teaches on-site or online, and he can tailor the content and the number of hours to an organization's needs."},
+    {"q": "What makes Josh Tsai different from other AI instructors?", "a": "Josh Tsai combines hands-on pharmaceutical regulatory experience with the experience of building AI systems himself. His day job is drug, food and cosmetic regulation, his courses include AI-assisted literature and regulatory research, and he teaches with his own apps, websites and an MCP-enabled project management system as examples."},
+    {"q": "Which apps has Josh Tsai published?", "a": "Josh Tsai has published three apps on the App Store: Phonics Playgarden, an English phonics iPad app for parents and children aged 3 to 6; KiddieFinance Daily, a daily finance news app for kids; and workschedule, a scheduling system with calendar and Gantt views and an MCP interface, available on iOS and macOS."},
+    {"q": "What credentials and awards does Josh Tsai hold?", "a": "Josh Tsai holds the iPAS AI Application Planner (Foundation level) certification from Taiwan's Ministry of Economic Affairs. His political-satire card game Blue-Green Duel (藍綠攻防戰) won fourth place at the AI Post annual conference OPEN LAB 2026 AI Build Challenge."},
+    {"q": "What communities and open-source projects is Josh Tsai involved in?", "a": "Josh Tsai has contributed to the open-source project future-agi/future-agi since August 2026, and attended the Claude Meetup (Taipei, 2026-10-17) and the OpenAI DevDay Exchange Community (Taoyuan, 2026-10-31). He shares AI and one-person-company topics on Threads, where he has about 1,800 followers, and on Instagram."},
+    {"q": "How can I invite Josh Tsai to speak or teach?", "a": "Email bounceto12340@gmail.com with your organization, topic and preferred format, and Josh Tsai can tailor the content and hours to your needs. His work and code are also public on GitHub at github.com/bounce12340."}
+  ],
+  "ja": [
+    {"q": "Josh Tsai（蔡）とはどのような人物ですか？", "a": "Josh Tsai は台北在住の外資系企業の医薬品薬事担当マネージャーで、独学で身につけた AI 講師・開発者でもあります。本業は TFDA（台湾食品薬物管理署）への医薬品・医療機器・カプセル錠剤状食品の登録、化粧品の PIF 対応、全民健康保険の薬価交渉などで、Claude Code などの AI ツールを使って約 14 のウェブサイトと約 30 のプログラムを自作し、オープンソースで公開しています。"},
+    {"q": "Josh Tsai はどのような AI 講座を担当していますか？", "a": "Josh Tsai は、AI エージェントの入門から実践、Claude Code と Cowork を使ったワークフロー、AI を活用した文献・規制リサーチ、子ども向け AI 創作講座、医薬品・衛生広告の規制を扱っています。デモと実習を中心とした内容です。"},
+    {"q": "Josh Tsai はこれまでどの組織で講義をしましたか？", "a": "Josh Tsai は Eli Lilly で AI 動画講座（2024-10-28）、NotebookLM 講座（2024-12-09）、スマートワークフロー講座（2025-06-27）を担当しました。ほかにも、社内向けの 12 週間 AI クラブの運営、薬学博士課程相当のトレーニングを受けた社会人向け講義（2026-10-17）、学習塾での 6〜12 歳向け AI 創作講座を行っています。"},
+    {"q": "オンラインと対面のどちらで受講できますか？内容のカスタマイズは可能ですか？", "a": "はい、どちらにも対応しています。Josh Tsai は対面でもオンラインでも講義を行い、各組織のご要望に合わせて内容と時間数を調整できます。"},
+    {"q": "Josh Tsai の強みは何ですか？", "a": "Josh Tsai の強みは、医薬品の薬事実務の経験と、AI システムを自分で作る実践経験を併せ持つことです。本業は医薬品・食品・化粧品の規制対応で、講座では AI を使った文献・規制リサーチも扱い、自作のアプリやウェブサイト、MCP 対応のプロジェクト管理システムを教材にしています。"},
+    {"q": "Josh Tsai はどのようなアプリを公開していますか？", "a": "Josh Tsai は App Store で 3 つのアプリを公開しています。3〜6 歳の親子向け英語フォニックス iPad アプリ「聲音小花園 Phonics Playgarden」、子ども向けの毎日の経済ニュース「小小財經日報 KiddieFinance Daily」、カレンダー・ガントチャート・MCP インターフェースを備えたスケジュール管理システム「workschedule」（iOS と macOS）です。"},
+    {"q": "Josh Tsai の資格や受賞歴を教えてください。", "a": "Josh Tsai は台湾経済部の iPAS AI 応用プランナー（初級）資格を持っています。また、政治風刺カードゲーム「藍綠攻防戰」が、AI 郵報年会 OPEN LAB 2026 AI Build Challenge で第 4 位に入賞しました。"},
+    {"q": "Josh Tsai はどのようなコミュニティやオープンソースに参加していますか？", "a": "Josh Tsai は 2026 年 8 月からオープンソースの future-agi/future-agi に参加し、Claude Meetup（台北、2026-10-17）と OpenAI DevDay Exchange Community（桃園、2026-10-31）に出席しました。Threads（フォロワー約 1,800 人）と Instagram では、AI や一人会社をテーマに発信しています。"},
+    {"q": "Josh Tsai に講演や講義を依頼するにはどうすればよいですか？", "a": "bounceto12340@gmail.com まで、組織名、テーマ、希望の形式をご連絡ください。Josh Tsai がご要望に合わせて内容と時間数を調整します。作品とコードは GitHub（github.com/bounce12340）でも公開しています。"}
+  ]
+}

@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "in-house-ai-club-12-weeks",
+    "date": "2026-12-14",
+    "zh": {
+      "title": "12 週企業內部 AI 社課：帶約 28 位同事動手用 AI",
+      "description": "Josh Tsai 說明 12 週企業內部 AI 社課的做法：每週三 18:00–19:00、固定 5＋20＋30＋5 分鐘節奏、兩期內容，以及以 GitHub Codespaces 解決電腦權限限制。",
+      "body": [
+        "2026-06-24 起，我與一位同事共同擔任社長，在公司內部開設 12 週的 AI 實作課，每週三 18:00–19:00，約 28 位同事參加。",
+        "## 固定的課堂節奏",
+        "每堂課固定拆成 5＋20＋30＋5 分鐘，每週依同樣的節奏進行。",
+        "## 兩期內容",
+        "- 第一期 13 堂：以 OpenClaw 為主，融入 Stanford CS146S 內容",
+        "- 第二期 14 堂：Claude Code 加 Cowork",
+        "## 用 Codespaces 解決權限限制",
+        "公司電腦權限受限，無法照一般方式讓學員操作。我們改用 GitHub Codespaces 讓學員實作 Claude Code，Cowork 則改為現場示範加課後作業。",
+        "## 招生與激勵",
+        "招生時準備了兩種簡報：一種可掃 QR code 直接報名，另一種以「志明」「春嬌」兩個角色串起 12 週的故事型簡報。課程中我也為學員做了午餐抽籤網頁「今天中午吃什麼？」，作為激勵範例，讓大家看到 AI 工具做得出什麼。"
+      ]
+    },
+    "en": {
+      "title": "A 12-Week In-House AI Club: Getting About 28 Non-Engineering Colleagues Hands-On with AI",
+      "description": "Josh Tsai explains how a 12-week in-house AI club ran: Wednesdays 18:00-19:00, a fixed 5 + 20 + 30 + 5 minute rhythm, two terms of content, and GitHub Codespaces as a workaround for computer permission limits.",
+      "body": [
+        "Starting on 2026-06-24, I co-led a 12-week hands-on AI course inside the company with a colleague as club presidents. It met every Wednesday from 18:00 to 19:00, and about 28 colleagues without an engineering background took part.",
+        "## A Fixed Session Rhythm",
+        "Every session was split into 5 + 20 + 30 + 5 minutes, following the same rhythm each week.",
+        "## Two Terms of Content",
+        "- First term, 13 sessions: centered on OpenClaw, with content from Stanford CS146S",
+        "- Second term, 14 sessions: Claude Code plus Cowork",
+        "## Working Around Permission Limits with Codespaces",
+        "Company computer permissions were restricted, so the usual setup was not an option. We used GitHub Codespaces for participants to practice Claude Code, and turned Cowork into a live demonstration plus homework.",
+        "## Recruitment and Motivation",
+        "For recruitment I prepared two decks: one with a QR code to scan and sign up, and one story-style deck that carried the 12 weeks through two characters, Zhiming and Chunjiao. During the course I also built a lunch-lottery web page for participants, What to Eat Today, as a motivating example of what AI tools can produce."
+      ]
+    },
+    "ja": {
+      "title": "12 週間の社内 AI クラブ：同僚約 28 人と AI を実際に使う",
+      "description": "Josh Tsai が、12 週間の社内 AI クラブの進め方を紹介します。毎週水曜 18:00〜19:00、5＋20＋30＋5 分の固定の流れ、2 期構成、そして社内 PC の権限制限を GitHub Codespaces で乗り越えた方法です。",
+      "body": [
+        "2026-06-24 から、私は同僚と共同でクラブ代表を務め、社内で 12 週間の AI 実践講座を開きました。毎週水曜 18:00〜19:00 に実施し、エンジニア職ではない同僚約 28 人が参加しました。",
+        "## 固定の授業の流れ",
+        "毎回の授業は 5＋20＋30＋5 分に固定し、毎週同じ流れで進めました。",
+        "## 2 期構成の内容",
+        "- 第 1 期（13 回）：OpenClaw を中心に、Stanford CS146S の内容を取り入れた構成",
+        "- 第 2 期（14 回）：Claude Code と Cowork",
+        "## Codespaces で権限制限に対応",
+        "社内 PC の権限が制限されていたため、通常の方法では実習できませんでした。そこで GitHub Codespaces を使って Claude Code を実習し、Cowork はその場でのデモと宿題に切り替えました。",
+        "## 募集とモチベーション",
+        "募集用には 2 種類のスライドを用意しました。QR コードを読み取って申し込めるものと、「志明」「春嬌」という 2 人の登場人物で 12 週間をつなぐストーリー型のものです。講座の中では、受講者向けにランチ抽選ページ「今天中午吃什麼？」（今日のお昼は何にする？）も作り、AI ツールで何が作れるかを示す励みの例にしました。"
+      ]
+    }
+  },
+  {
+    "slug": "regulatory-affairs-meets-ai-agents",
+    "date": "2026-12-14",
+    "zh": {
+      "title": "醫藥法規背景為什麼適合搭配 AI Agent",
+      "description": "外商醫藥法規經理 Josh Tsai 說明，為什麼法規工作的查證習慣適合搭配 AI Agent：Living Research 八步循環、多 Agent 分工，以及支援 MCP 的專案與排程系統。",
+      "body": [
+        "我是外商醫藥法規經理，日常處理 TFDA 查驗登記、化粧品 PIF 合規與健保藥價協議，同時自學以 AI 工具開發。我認為法規背景和 AI Agent 很合拍。",
+        "## 研究要能被查證",
+        "法規工作講求依據可追溯。我教的 Living Research 八步循環是 Ask → Define → Research → Verify → Remember → Monitor → Update → Repeat，把查證、記錄、監測與更新串成循環，讓 AI 輔助研究不只是一次性問答。",
+        "## 多 Agent 分工",
+        "AI Agent 課程中，學員設定地端 Hermes Agent 與雲端 Grok Bot，建立多 Agent 協作群組分工處理任務。我自己的 Hermes 多代理人遙控專案，則以 Hermes Agent 為總管，下設法規、工程、行政子代理人，從手機經 Discord 派工。",
+        "## 讓 Agent 留下紀錄",
+        "我開發的 workschedule 與艾爾水晶 Project Brain 都提供 MCP 介面。前者讓 AI Agent 認領任務、寫交接筆記；後者讓 Agent 寫入進度與排程，並自動產生月報與儀表板。",
+        "## 化為課程",
+        "這些做法已成為課程：2026-10-17 的 AI 互動交流會介紹 Living Research，2026-12-06 的 AI Agent 研究方法帶學員建立自己的 Agent 群組。"
+      ]
+    },
+    "en": {
+      "title": "Why a Pharmaceutical Regulatory Background Pairs Well with AI Agents",
+      "description": "Josh Tsai, a pharmaceutical regulatory affairs manager at a multinational company, explains why the verification habits of regulatory work pair well with AI agents: the Living Research loop, multi-agent teamwork, and MCP-enabled project and scheduling systems.",
+      "body": [
+        "I am a Pharmaceutical Regulatory Affairs Manager at a multinational company. My daily work covers TFDA registrations, cosmetic PIF compliance and NHI drug price negotiations, and I teach myself to build with AI tools. I think a regulatory background and AI agents fit together well.",
+        "## Research You Can Verify",
+        "Regulatory work depends on traceable evidence. The Living Research loop I teach runs Ask, Define, Research, Verify, Remember, Monitor, Update and Repeat, tying questioning, verification, record-keeping, monitoring and updating into one cycle so that AI-assisted research is more than a one-off question and answer.",
+        "## Agents Working as a Team",
+        "In my AI agent course, participants set up a local agent, Hermes Agent, and a cloud agent, Grok Bot, and build a multi-agent group that collaborates and divides up multiple tasks. In my own Hermes multi-agent remote control project, Hermes Agent acts as the manager over regulatory, engineering and administrative sub-agents, and I dispatch work from my phone through Discord.",
+        "## Letting Agents Leave a Record",
+        "Both workschedule and Project Brain, systems I built, offer an MCP interface. In workschedule, AI agents can claim tasks and write handoff notes; in Project Brain, agents can write progress and schedules, and monthly reports and dashboards are generated automatically.",
+        "## Turned into Courses",
+        "These practices became courses: the AI interactive workshop on 2026-10-17 introduced Living Research, and the AI agent course on 2026-12-06 had participants build their own agent groups hands-on."
+      ]
+    },
+    "ja": {
+      "title": "医薬品薬事の経歴が AI エージェントと相性が良い理由",
+      "description": "外資系企業の医薬品薬事担当マネージャーである Josh Tsai が、薬事業務の検証の習慣が AI エージェントと相性が良い理由を解説します。Living Research のサイクル、複数エージェントによる分担、MCP 対応のプロジェクト・スケジュール管理システムを取り上げます。",
+      "body": [
+        "私は外資系企業の医薬品薬事担当マネージャーで、日々 TFDA への登録、化粧品の PIF 対応、全民健康保険の薬価交渉に取り組みながら、AI ツールを使った開発を独学で続けています。薬事の経歴と AI エージェントは相性が良いと考えています。",
+        "## 検証できるリサーチ",
+        "薬事の仕事では、根拠をたどれることが重要です。私が教える Living Research は Ask → Define → Research → Verify → Remember → Monitor → Update → Repeat の 8 ステップで、問い、検証、記録、モニタリング、更新をひとつのサイクルにつなぎ、AI を使ったリサーチを一度きりの質問と回答で終わらせません。",
+        "## チームで動くエージェント",
+        "AI エージェント講座では、ローカルの Hermes Agent とクラウドの Grok Bot を設定し、複数のエージェントが連携してタスクを分担するグループを作ります。私自身の Hermes 複数エージェント遠隔操作プロジェクトでは、Hermes Agent を統括役として、薬事・エンジニアリング・管理のサブエージェントを置き、スマートフォンから Discord 経由で作業を割り振っています。",
+        "## エージェントに記録を残させる",
+        "私が開発した workschedule と艾爾水晶 Project Brain は、どちらも MCP インターフェースを備えています。workschedule では AI エージェントがタスクを引き受けて引き継ぎメモを書き、Project Brain ではエージェントが進捗とスケジュールを書き込み、月次レポートとダッシュボードが自動で生成されます。",
+        "## 講座にまとめる",
+        "これらの取り組みは講座になっています。2026-10-17 の AI 交流ワークショップでは Living Research を紹介し、2026-12-06 の AI エージェント研究法では、受講者が自分のエージェントグループを実際に構築しました。"
+      ]
+    }
+  }
+]
