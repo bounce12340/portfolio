@@ -6,14 +6,15 @@
       "title": "企業內部 AI 社課｜12 週 AI 實作課",
       "summary": "一門在公司內部開設的 12 週 AI 實作課，由 Josh Tsai 與一位同事共同擔任社長，帶領約 28 位同事動手使用 AI 工具。課程自 2026-06-24 起，每週三 18:00–19:00 進行。",
       "audience": "企業內部同事，約 28 位",
-      "format": "2026-06-24 起，每週三 18:00–19:00；固定課堂節奏為 5＋20＋30＋5 分鐘；分兩期進行：第一期 13 堂，第二期 14 堂",
+      "format": "2026-06-24 起，每週三 18:00–19:00；固定課堂節奏為 5＋20＋30＋5 分鐘；分兩期進行：第一期 12 堂，第二期 14 堂",
       "outcomes": [
         "能在受限的公司電腦環境下，改用 GitHub Codespaces 實作 Claude Code",
-        "能認識並操作 OpenClaw、Claude Code 與 Cowork 等 AI 工具"
+        "能操作 Claude 的 Artifacts、專案與 Cowork，並嘗試 vibe coding",
+        "能使用 AI Agent 協助完成自己的日常工作"
       ],
       "outline": [
-        "第一期（13 堂）：以 OpenClaw 為主，融入 Stanford CS146S 內容",
-        "第二期（14 堂）：Claude Code 加 Cowork",
+        "第一期（12 堂）：以 Claude 為主，涵蓋 Artifacts、專案（Projects）、Cowork 與 vibe coding",
+        "第二期（14 堂）：以 AI Agent 為主，教學員如何使用 Agent 協助完成自己的日常工作",
         "因公司電腦權限受限，Claude Code 改以 GitHub Codespaces 讓學員實作；Cowork 改為示範加作業",
         "招生素材：可掃 QR code 的簡報，以及以角色「志明」「春嬌」串起 12 週的故事型簡報",
         "激勵範例：為學員製作午餐抽籤網頁「今天中午吃什麼？」"
@@ -24,14 +25,15 @@
       "title": "In-House AI Club: A 12-Week Hands-On AI Course",
       "summary": "A 12-week hands-on AI course run inside a company, co-led by Josh Tsai and a colleague as club presidents, guiding about 28 colleagues to work directly with AI tools. It began on 2026-06-24 and met every Wednesday from 18:00 to 19:00.",
       "audience": "Colleagues inside the company, about 28 participants",
-      "format": "From 2026-06-24, every Wednesday 18:00-19:00; each session follows a fixed 5 + 20 + 30 + 5 minute rhythm; run in two terms: 13 sessions in the first term and 14 in the second",
+      "format": "From 2026-06-24, every Wednesday 18:00-19:00; each session follows a fixed 5 + 20 + 30 + 5 minute rhythm; run in two terms: 12 sessions in the first term and 14 in the second",
       "outcomes": [
         "Run Claude Code through GitHub Codespaces when company computer permissions are restricted",
-        "Get to know and operate AI tools such as OpenClaw, Claude Code and Cowork"
+        "Use Claude's Artifacts, Projects and Cowork, and try vibe coding",
+        "Use AI agents to help get their own daily work done"
       ],
       "outline": [
-        "First term (13 sessions): centered on OpenClaw, with content from Stanford CS146S",
-        "Second term (14 sessions): Claude Code plus Cowork",
+        "First term (12 sessions): centered on Claude, covering Artifacts, Projects, Cowork and vibe coding",
+        "Second term (14 sessions): centered on AI agents, teaching participants to use agents to get their own daily work done",
         "Because company computer permissions were limited, participants practiced Claude Code in GitHub Codespaces, and Cowork was taught through demonstrations and assignments",
         "Recruitment materials: a slide deck with a scannable QR code, and a story-style 12-week deck built around two characters, Zhiming and Chunjiao",
         "Motivation example: a lunch-lottery web page for participants called What to Eat Today"
@@ -42,14 +44,15 @@
       "title": "社内 AI クラブ｜12 週間の AI 実践講座",
       "summary": "社内で開講した 12 週間の AI 実践講座で、Josh Tsai が同僚と共同でクラブ代表を務め、約 28 人の同僚と一緒に AI ツールを実際に使いました。2026-06-24 に始まり、毎週水曜 18:00〜19:00 に実施しました。",
       "audience": "社内の同僚、約 28 人",
-      "format": "2026-06-24 開始、毎週水曜 18:00〜19:00。毎回 5＋20＋30＋5 分の固定の流れで進行。2 期制で、第 1 期は 13 回、第 2 期は 14 回",
+      "format": "2026-06-24 開始、毎週水曜 18:00〜19:00。毎回 5＋20＋30＋5 分の固定の流れで進行。2 期制で、第 1 期は 12 回、第 2 期は 14 回",
       "outcomes": [
         "社内 PC の権限が制限されている環境でも、GitHub Codespaces で Claude Code を実習できる",
-        "OpenClaw、Claude Code、Cowork などの AI ツールを知り、操作できる"
+        "Claude の Artifacts、プロジェクト、Cowork を使い、バイブコーディングを試せる",
+        "AI エージェントを使って自分の日常業務を進められる"
       ],
       "outline": [
-        "第 1 期（13 回）：OpenClaw を中心に、Stanford CS146S の内容を取り入れた構成",
-        "第 2 期（14 回）：Claude Code と Cowork",
+        "第 1 期（12 回）：Claude を中心に、Artifacts、プロジェクト、Cowork、バイブコーディングを扱う構成",
+        "第 2 期（14 回）：AI エージェントを中心に、エージェントで自分の日常業務を進める方法を学ぶ",
         "社内 PC の権限制限のため、Claude Code は GitHub Codespaces で実習し、Cowork はデモと課題で実施",
         "募集用資料：QR コードを読み取れるスライドと、「志明」「春嬌」という 2 人の登場人物で 12 週間をつなぐストーリー型スライド",
         "モチベーション向上の例：受講者向けのランチ抽選ページ「今天中午吃什麼？」（今日のお昼は何にする？）"
