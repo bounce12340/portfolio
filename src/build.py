@@ -26,6 +26,7 @@ BASE = "https://joshtsai-portfolio.contextneedle.com"
 MAIL = ""  # resolved at runtime (see module docstring)
 GITHUB = "https://github.com/bounce12340"
 INSTAGRAM = "https://www.instagram.com/bounce12340/"
+THREADS = "https://www.threads.com/@bounce12340"
 LANGS = ["zh", "en", "ja"]
 HTML_LANG = {"zh": "zh-Hant-TW", "en": "en", "ja": "ja"}
 HREFLANG = {"zh": "zh-Hant", "en": "en", "ja": "ja"}
@@ -508,7 +509,7 @@ def person_node(c, L):
         "jobTitle": U["job"], "description": U["desc"],
         "url": BASE + "/", "image": BASE + "/josh.jpg", "email": MAIL,
         "address": {"@type": "PostalAddress", "addressLocality": "Taipei", "addressCountry": "TW"},
-        "sameAs": [GITHUB, INSTAGRAM], "knowsAbout": KNOWS,
+        "sameAs": [GITHUB, INSTAGRAM, THREADS], "knowsAbout": KNOWS,
         "award": "OPEN LAB 2026 AI Build Challenge – 4th place",
         "hasCredential": {"@type": "EducationalOccupationalCredential", "name": U["cred"], "credentialCategory": "certification",
                           "recognizedBy": {"@type": "Organization", "name": U["credOrg"]}},
@@ -869,6 +870,7 @@ def build_llms(c, m, out):
     L.append("- Email: %s" % MAIL)
     L.append("- GitHub: %s" % GITHUB)
     L.append("- Instagram: %s" % INSTAGRAM)
+    L.append("- Threads: %s" % THREADS)
     L.append("- Website: %s/" % BASE)
     write(out / "llms.txt", "\n".join(L) + "\n")
 
