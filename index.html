@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Josh｜法規 × AI 講師作品集</title>
+<meta name="description" content="Josh，醫藥法規事務經理與 AI 講師。Eli Lilly 企業 AI 課程講師、OPEN LAB 2026 AI Build Challenge 第四名，3 款 App 上架 App Store。提供 AI Agent、Claude Code 與 AI 研究方法授課。">
+<meta property="og:title" content="Josh｜法規 × AI 講師作品集">
+<meta property="og:description" content="醫藥法規 × AI 教學與實作：企業 AI 內訓、AI Agent 課程、App Store 上架作品。歡迎邀請授課。">
+<meta property="og:type" content="website">
+<meta name="author" content="Josh">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f4fb,#06080f);--ink:light-dark(#0f1220,#eef0f8);--mute:light-dark(#4a5066,#a8aec4);--blue:light-dark(#1d4ed8,#7b9bff);--teal:light-dark(#0f766e,#4fd1c5);--violet:light-dark(#6d28d9,#b49bff);--coral:light-dark(#c2410c,#ff9a62);--rose:light-dark(#be185d,#ff7eb6);--glass:light-dark(rgba(255,255,255,.58),rgba(22,27,46,.55));--gb:light-dark(rgba(255,255,255,.85),rgba(255,255,255,.14));--hi:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.2));--sh:light-dark(rgba(40,50,110,.14),rgba(0,0,0,.5))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.12}a{color:var(--blue)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(14px,3vw,32px)}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.t{border-radius:28px;padding:24px;background:linear-gradient(160deg,var(--hi) 0%,transparent 38%),var(--glass);border:1px solid var(--gb);box-shadow:inset 0 1px 0 var(--hi),inset 0 14px 22px -16px rgba(255,255,255,.7),0 14px 36px var(--sh);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.t:hover{transform:translateY(-4px) scale(1.01);box-shadow:inset 0 1px 0 var(--hi),0 24px 50px var(--sh)}
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:dense;gap:16px}
+.w2{grid-column:span 2}.h2{grid-row:span 2}.w4{grid-column:1/-1}
+@media(max-width:960px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.w4{grid-column:1/-1}}
+@media(max-width:560px){.bento{grid-template-columns:minmax(0,1fr)}.w2,.w4{grid-column:auto}.h2{grid-row:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.t:hover{transform:none}}
+@media (prefers-reduced-transparency:reduce){.t,nav{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:light-dark(#fff,#151a2c)!important}}
+</style>
+</head>
+<body>
+
+<style>
+.aur{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aur i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;filter:blur(60px);opacity:.5;animation:drift 14s ease-in-out infinite alternate}
+.aur i:nth-child(1){background:radial-gradient(circle,#3b6cff,transparent 65%);left:-20vmax;top:-25vmax}
+.aur i:nth-child(2){background:radial-gradient(circle,#14c6b4,transparent 65%);right:-25vmax;top:-15vmax;animation-duration:18s;animation-delay:-4s}
+.aur i:nth-child(3){background:radial-gradient(circle,#9b5cff,transparent 65%);left:20vmax;top:30vh;animation-duration:16s;animation-delay:-8s}
+.aur i:nth-child(4){background:radial-gradient(circle,#ff7a45,transparent 65%);right:-10vmax;bottom:-35vmax;animation-duration:20s;animation-delay:-2s}
+.aur i:nth-child(5){background:radial-gradient(circle,#ff4f9a,transparent 65%);left:-15vmax;bottom:-30vmax;animation-duration:22s;animation-delay:-11s}
+@keyframes drift{0%{transform:translate(0,0) scale(1) rotate(0)}50%{transform:translate(8vmax,6vmax) scale(1.15) rotate(25deg)}100%{transform:translate(-6vmax,10vmax) scale(.95) rotate(-15deg)}}
+nav{position:sticky;top:0;z-index:5;background:var(--glass);border-bottom:1px solid var(--gb);-webkit-backdrop-filter:blur(30px) saturate(200%);backdrop-filter:blur(30px) saturate(200%)}
+nav .wrap{display:flex;align-items:center;gap:4px;min-height:60px;flex-wrap:wrap}
+nav b{font:700 20px "Space Grotesk";margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:500}
+nav a:hover{background:var(--hi)}
+nav .cta{background:var(--blue);color:#fff}
+@media(max-width:560px){nav b{width:100%;padding-top:8px}nav a{padding:8px 10px;font-size:15px}}
+</style>
+<div class="aur" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<nav><div class="wrap"><b>Josh</b><a href="#exp">經歷</a><a href="#works">作品</a><a href="#courses">課程</a><a class="cta" data-mail href="mailto:bounceto12340@gmail.com">邀請授課</a></div></nav>
+
+<style>
+.hero{padding:32px 0 24px}
+.intro{display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:32px}
+.intro h1{font-size:clamp(34px,4.6vw,56px);font-weight:900}
+.intro h1 span{background:linear-gradient(90deg,var(--blue),var(--teal) 50%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.intro p{margin:0;color:var(--mute);font-size:17px;max-width:36em}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font:700 16px "Noto Sans TC";text-decoration:none;border:1px solid var(--gb);cursor:pointer;transition:transform .2s,filter .2s}
+.btn.p{background:linear-gradient(180deg,color-mix(in srgb,var(--blue) 78%,#fff),var(--blue));color:#fff;border-color:transparent;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 10px 24px color-mix(in srgb,var(--blue) 35%,transparent)}
+.btn.s{background:var(--glass);color:var(--blue)}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.06)}.btn:active{transform:scale(.97)}
+.stat{display:flex;flex-direction:column;justify-content:flex-end;gap:4px}
+.stat strong{font:700 clamp(40px,5vw,60px)/1 "Space Grotesk";color:var(--c)}
+.stat span{color:var(--mute);font-size:15px;font-weight:500}
+.lab{background:linear-gradient(135deg,#1d4ed8,#6d28d9 60%,#be185d)!important;color:#fff;border-color:rgba(255,255,255,.3)!important}
+.lab small{font:700 13px "Space Grotesk";opacity:.85}
+.lab strong{display:block;font:700 clamp(44px,5vw,64px)/1 "Space Grotesk";margin:6px 0}
+.lab a{color:#fff;font-weight:700}
+.tagt{display:flex;flex-wrap:wrap;gap:8px;align-content:center}
+.tagt span{padding:6px 12px;border-radius:999px;background:var(--hi);border:1px solid var(--gb);font-size:14px}
+</style>
+<header class="hero"><div class="wrap bento">
+ <div class="t intro w2 h2">
+  <h1>把醫藥法規的嚴謹，<br><span>帶進 AI 教學與實作。</span></h1>
+  <p>我是 Josh，天義企業法規事務經理。白天處理藥品、食品與化粧品的查驗登記與健保藥價；其餘時間用 Claude Code 自學打造 App 與 AI Agent，並在企業、專業社群與兒童課堂教 AI。</p>
+  <div class="btns"><a class="btn p" data-mail href="mailto:bounceto12340@gmail.com">用 Outlook 寄信邀請授課</a><button type="button" class="btn s" data-copy>複製信箱 bounceto12340@gmail.com</button><a class="btn s" href="#works">看 AI 作品</a></div>
+ </div>
+ <div class="t lab"><small>OPEN LAB 2026・AI BUILD CHALLENGE</small><strong>第 4 名</strong>作品「藍綠攻防戰」<br><a href="https://bluegreen-duel.pages.dev/?lang=zh">開始遊戲 →</a></div>
+ <div class="t stat" style="--c:var(--blue)"><strong>3</strong><span>款 App 上架 App Store</span></div>
+ <div class="t stat" style="--c:var(--teal)"><strong>14</strong><span>個自建並開源的網站</span></div>
+ <div class="t stat" style="--c:var(--coral)"><strong>30</strong><span>支自寫程式／小工具</span></div>
+ <div class="t stat w2" style="--c:var(--violet)"><strong>8 門</strong><span>企業、專業社群與兒童 AI 課程，含 Eli Lilly 三場企業授課</span></div>
+ <div class="t stat" style="--c:var(--rose)"><strong>1,800</strong><span>位 Threads 追蹤者</span></div>
+ <div class="t tagt"><span>法規事務 RA</span><span>AI Agent</span><span>企業內訓</span><span>兒童 AI</span><span>開源貢獻</span></div>
+</div></header>
+
+<style>
+.sec{padding:40px 0}
+.sh{margin:0 0 18px}.sh h2{font-size:clamp(28px,3.6vw,40px);font-weight:900}.sh p{margin:6px 0 0;color:var(--mute)}
+.tl{list-style:none;margin:12px 0 0;padding:0}
+.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--gb)}
+.tl li:first-child{border-top:0}
+.tl time{font:700 13px/1.6 "Space Grotesk";color:var(--blue)}
+.tl h3{font-size:16px}.tl p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+.t h3.k{font-size:19px;margin-bottom:10px;color:var(--c,var(--blue))}
+.t ul{margin:0;padding-left:1.2em}.t li{margin:3px 0}
+</style>
+<section class="sec" id="exp"><div class="wrap">
+ <div class="sh"><h2>經歷與資歷</h2><p>本業是醫藥法規，AI 是一路自學、實作再拿去教人的第二專長。</p></div>
+ <div class="bento">
+  <div class="t w2 h2"><h3 class="k">時間軸</h3><ol class="tl" id="tl"></ol></div>
+  <div class="t w2" style="--c:var(--blue)"><h3 class="k">本業｜法規事務經理</h3><ul><li>TFDA 藥品、膠囊錠狀食品查驗登記</li><li>化粧品 PIF 產品資訊檔案合規</li><li>全民健保藥品價格協議</li><li>以色列、歐洲、日本原廠在臺法規窗口</li><li>熟悉 ICH、CODEX、EU SCCS 等國際規範</li></ul></div>
+  <div class="t" style="--c:var(--rose)"><h3 class="k">證照與獲獎</h3><ul><li>AI 郵報 OPEN LAB 2026 AI Build Challenge 第四名</li><li>經濟部 iPAS AI 應用規劃師（初級）</li></ul></div>
+  <div class="t" style="--c:var(--violet)"><h3 class="k">常用 AI 工具</h3><ul><li>Claude Code、Cowork、OpenClaw、Hermes Agent</li><li>MCP、SKILL.md、Prompt 框架</li><li>Gemini／ADK、Cloudflare</li></ul></div>
+ </div>
+</div></section>
+
+<style>
+.work{display:flex;flex-direction:column;gap:10px;padding:0;overflow:hidden}
+.work .top{padding:20px 22px 16px;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 90%,transparent),color-mix(in srgb,var(--c) 55%,transparent));color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
+.work .top small{font-size:13px;opacity:.9}
+.work .top small span{margin-left:6px;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.22)}
+.work .top h3{font-size:21px;margin-top:6px}
+.work .w2 .top h3,.work.w2 .top h3{font-size:26px}
+.work .b{padding:4px 22px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.work p{margin:0;font-size:15px}
+.work .st{font-size:13px;color:var(--mute)}
+.work .ln{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
+.work .ln a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--hi);border:1px solid var(--gb);font-weight:700;font-size:14px;text-decoration:none}
+.work .ln a:first-child{background:var(--c);color:#fff;border-color:transparent}
+</style>
+<section class="sec" id="works"><div class="wrap">
+ <div class="sh"><h2>AI 作品</h2><p>全部以 Claude Code 等 AI 工具自行開發，多數程式碼公開在 GitHub。</p></div>
+ <div class="bento" id="workGrid"></div>
+</div></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.filters button{font:500 15px "Noto Sans TC";min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--gb);background:var(--glass);color:var(--ink);cursor:pointer;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.filters button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:transparent;font-weight:700}
+.course{display:flex;flex-direction:column;gap:8px;background:linear-gradient(160deg,var(--hi),transparent 38%),linear-gradient(color-mix(in srgb,var(--c) 14%,transparent),color-mix(in srgb,var(--c) 4%,transparent)),var(--glass)}
+.course .cat{align-self:start;font-size:13px;font-weight:700;color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent);padding:3px 10px;border-radius:999px}
+.course h3{font-size:19px;color:var(--c)}
+.course .meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--mute)}
+.course p{margin:0;font-size:15px}
+.course ul{font-size:14px;color:var(--mute)}
+</style>
+<section class="sec" id="courses"><div class="wrap">
+ <div class="sh"><h2>教學課程</h2><p>從企業同事、藥學博士背景的專業人士到國小學童，依對象設計不同深度的 AI 課程。</p></div>
+ <div class="filters" id="filters" role="group" aria-label="課程主題篩選"></div>
+ <div class="bento" id="courseGrid"></div>
+</div></section>
+
+<style>
+.ct h2{font-size:clamp(28px,3.6vw,40px);font-weight:900}
+.ct p{color:var(--mute)}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.topics span{padding:6px 12px;border-radius:999px;background:var(--hi);border:1px solid var(--gb);font-size:14px}
+.cl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.cl li{padding:12px 16px;border-radius:16px;background:var(--hi);border:1px solid var(--gb);overflow-wrap:anywhere}
+.cl b{display:block;font-size:13px;color:var(--mute)}
+.cl a{font-weight:700}
+footer{padding:28px 0 40px;font-size:14px;color:var(--mute)}
+</style>
+<section class="sec" id="contact"><div class="wrap bento">
+ <div class="t ct w2 h2">
+  <h2>邀請授課・合作洽談</h2>
+  <p>可依單位需求客製內容與時數，實體或線上皆可。</p>
+  <div class="topics"><span>AI Agent 入門到實作</span><span>Claude Code／Cowork 工作流</span><span>AI 輔助文獻與法規研究</span><span>兒童 AI 創作課</span><span>醫藥衛生廣告法規</span></div>
+  <div class="btns"><a class="btn p" data-mail href="mailto:bounceto12340@gmail.com">用 Outlook 寄信邀請授課／指導</a><button type="button" class="btn s" data-copy>複製信箱</button></div>
+  <p>「用 Outlook 寄信」會開啟電腦預設的郵件程式（如 Outlook）並帶入邀請信範本；若沒有反應，請按「複製信箱」，再貼到 Gmail 等網頁信箱寄出。</p>
+ </div>
+ <div class="t w2 h2"><ul class="cl">
+  <li><b>Email</b><a href="mailto:bounceto12340@gmail.com">bounceto12340@gmail.com</a></li>
+  <li><b>GitHub</b><a href="https://github.com/bounce12340">github.com/bounce12340</a></li>
+  <li><b>Instagram</b><a href="https://www.instagram.com/bounce12340/">@bounce12340</a></li>
+  <li><b>社群</b>Threads／Instagram：分享 AI 與一人公司實戰</li>
+  <li><b>所在地</b>臺北市</li>
+ </ul></div>
+</div></section>
+<style>
+#toTop{position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:9;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:linear-gradient(160deg,var(--hi),transparent 50%),var(--glass);border:1px solid var(--gb);box-shadow:inset 0 1px 0 var(--hi),0 10px 28px var(--sh);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);opacity:0;transform:translateY(12px) scale(.9);pointer-events:none;transition:opacity .25s,transform .25s}
+#toTop.on{opacity:1;transform:none;pointer-events:auto}
+#toTop:hover{transform:translateY(-2px)}
+#toTop svg{width:22px;height:22px}
+#toast{position:fixed;left:50%;bottom:28px;z-index:10;transform:translate(-50%,20px);opacity:0;padding:12px 18px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;font-size:15px;pointer-events:none;transition:opacity .25s,transform .25s;max-width:calc(100vw - 32px)}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<button type="button" id="toTop" aria-label="回到最上面"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<div id="toast" role="status" aria-live="polite"></div>
+<footer><div class="wrap">© 2026 Josh・法規 × AI 講師作品集</div></footer>
+
+<script>
+{
+const tl=[
+ ["2024-10-28","Eli Lilly AI 影音課程","第一場企業授課：用文字、影像與音樂生成工具做出一支預告片。"],
+ ["2024-12-09","Eli Lilly NotebookLM 課程","以 NotebookLM 整理論文與文件，建立 AI 輔助的研究方法。"],
+ ["2025-06-27","Eli Lilly｜打造你的智慧工作流","為業務與研究團隊講授 AI Agent 與 Power Automate、n8n 自動化。"],
+ ["2026-06","創辦 UIC AI 社課","與同事共同擔任社長，每週三晚間授課，帶 28 位同事實作 AI。"],
+ ["2026-08","開源專案貢獻者","開始參與 future-agi/future-agi 開源專案。"],
+ ["2026-10-17","講授「當 AI 成為您的研究夥伴」","對象為藥學博士班訓練背景的在職專業人士；同日參加 Claude Meetup（臺北）。"],
+ ["2026-10-31","OpenAI DevDay Exchange Community","於桃園參與開發者交流活動。"],
+ ["2026-12-06","講授 AI Agent 研究方法","5 人小班，帶在職人士與一人公司打造分擔工作的 AI Agent。"],
+ ["2026-12","OPEN LAB 2026 AI 實作挑戰賽第四名","以 AI 開發的網頁卡牌遊戲「藍綠攻防戰」參加 AI 郵報年會 OPEN LAB 大賽，獲得第四名。"],
+ ["2026-12","聲音小花園上架 App Store","自行開發的 iPad 自然發音 App 正式上架；同月更新 2026 年版衛生廣告法規訓練。"]
+];
+document.getElementById('tl').innerHTML=tl.map(([d,h,p])=>`<li><time>${d}</time><div><h3>${h}</h3><p>${p}</p></div></li>`).join('');
+
+const courses=[
+ {z:"w2",c:"企業內訓",t:"UIC AI 社課｜12 週 AI 實作課",m:["2026-06 起","每週三 18:00–19:00","約 28 位學員"],d:"公司內部草根 AI 社團，從零帶同事把 AI 用進日常工作。",l:["固定 5＋20＋30＋5 分鐘課堂節奏","第一期以 OpenClaw 為主，融入 Stanford CS146S 內容","第二期轉向 Claude Code＋Cowork","以 GitHub Codespaces 解決公司電腦權限限制"]},
+ {z:"w2",c:"專業進修",t:"AI Agent 研究方法｜打造分擔工作的 AI 助手",m:["2026-12-06","小班制","5 位學員"],d:"對象為在職人士與一人公司，學會設立協助工作的 AI Agent 群組，降低工作負荷，一個人也能擁有一間公司的規模。",l:["盤點可交給 AI Agent 的工作項目","設計 Agent 的角色、工具與工作流程","設定地端 Agent「Hermes Agent」與雲端 Agent「Grok Bot」","建立多 Agent 交互協作的群組，分工處理多項任務","現場建立並調整自己的工作助手"]},
+ {z:"w2",c:"企業內訓",t:"Eli Lilly｜打造你的智慧工作流",m:["2025-06-27","18:30–19:30","業務與研究團隊"],d:"評估流程自動化與生成式 AI 運用：從認識 AI Agent 到動手建立第一個自動化流程。",l:["AI Agent 與傳統 AI 工具的差異及四大核心能力","Power Automate 與 n8n 比較、平台選擇指南","現場實作：觸發條件＋條件判斷＋執行動作","學員分享工作痛點，講師評估可行性與工具"]},
+ {z:"",c:"企業內訓",t:"Eli Lilly｜NotebookLM 課程",m:["2024-12-09","企業授課"],d:"以 NotebookLM 為核心，示範如何用 AI 做論文研究。",l:["建立以論文與文件為來源的筆記本","針對來源內容提問、產生摘要","建立可重複使用的 AI 研究流程"]},
+ {z:"",c:"企業內訓",t:"Eli Lilly｜AI 影音課程",m:["2024-10-28","1 小時實作課"],d:"以動畫電影預告片為題，從劇本、畫面、配樂到剪輯全部用 AI 完成。",l:["ChatGPT、Claude 撰寫劇本","MidJourney、Suno 生成畫面與配樂","Canva、Clipchamp 整合剪輯"]},
+ {z:"w2",c:"專業進修",t:"AI 互動交流會｜當 AI 成為您的研究夥伴",m:["2026-10-17","半日 3.5 小時","約 8 位學員"],d:"為藥學博士班訓練背景的在職專業人士設計，示範以 AI 做文獻與法規研究。",l:["Living Research 循環：提問、查證、記憶、監測、更新","現場 Demo 與實作","學員回饋佳，獲邀開設續集 AI Agent 課程"]},
+ {z:"",c:"兒童教育",t:"國小學童 AI 創作課｜12 週教案",m:["6–12 歲","基礎班＋進階班"],d:"讓孩子用 AI 做出自己的小程式、小遊戲與小影片。",l:["創作導向，讓 AI 程式「動起來」","實際安裝 MCP（如 Blender MCP）","基礎班老師預裝；進階班從零安裝"]},
+ {z:"",c:"法規訓練",t:"衛生廣告法規教育訓練",m:["業務／行銷新人","2026 年版"],d:"把藥品、食品、化粧品廣告規範轉成新人看得懂、考得過的教材。",l:["法規重點與常見違規","公司銷輔品授權流程","考試卷驗收學習成效"]}
+];
+const col={"企業內訓":"--blue","專業進修":"--teal","兒童教育":"--coral","法規訓練":"--rose"};
+const cats=["全部",...new Set(courses.map(x=>x.c))];
+const fEl=document.getElementById('filters'),gEl=document.getElementById('courseGrid');
+let cur="全部";
+function render(){
+ fEl.innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join('');
+ gEl.innerHTML=courses.filter(x=>cur==="全部"||x.c===cur).map(x=>`<article class="t course ${cur==="全部"?x.z:""}" style="--c:var(${col[x.c]})"><span class="cat">${x.c}</span><h3>${x.t}</h3><div class="meta">${x.m.map(s=>`<span>${s}</span>`).join('')}</div><p>${x.d}</p><ul>${x.l.map(s=>`<li>${s}</li>`).join('')}</ul></article>`).join('');
+}
+fEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;render();const n=fEl.querySelector(`[data-c="${cur}"]`);n&&n.focus()});
+render();
+
+const works=[
+ {z:"w2",c:"#1d4ed8",k:"iOS App",t:"聲音小花園 Phonics Playgarden",s:"App Store・v1.0",d:"給 3–6 歲親子一起玩的英文自然發音 App，含原創教材與互動設計，已在 App Store 上架，並同步推出網站版。",st:"Claude Code・iPadOS・Web",ln:[["App Store 下載","https://apps.apple.com/tw/app/%E8%81%B2%E9%9F%B3%E5%B0%8F%E8%8A%B1%E5%9C%92/id6839877305"],["官方網站","https://phonicsplaygarden.com"],["GitHub","https://github.com/bounce12340/phonics-playgarden-ipad"]]},
+ {z:"w2",c:"#0f766e",k:"iOS App＋網站",t:"小小財經日報",s:"App Store・v1.3",d:"寫給孩子看的每日財經新聞，iOS App 已上架 App Store；網站版串接 Paddle 金流，正式開放月訂閱。",st:"Claude Code・iOS・Cloudflare Workers・Paddle",ln:[["App Store 下載","https://apps.apple.com/tw/app/%E5%B0%8F%E5%B0%8F%E8%B2%A1%E7%B6%93%E6%97%A5%E5%A0%B1/id6839541230"],["官方網站","https://kiddiefinancedaily.com"],["GitHub","https://github.com/bounce12340/kiddiefinance"]]},
+ {z:"w2 h2",c:"#c2410c",k:"iOS＋macOS App",t:"工作排程系統 workschedule",s:"iOS 1.4.0・macOS 1.4.1",d:"管理工作、會議與循環作業的排程系統，含月曆、甘特圖與跨帳號分享；單一 HTML 檔、零依賴，部署到 Cloudflare Workers＋D1 即可多人跨裝置同步。提供 MCP 介面，讓 AI Agent 認領任務、寫交接筆記；每筆修改都能一鍵復原，也可設成「先審核再生效」。",st:"Claude Code・iOS・macOS・Cloudflare Workers・MCP",ln:[["App Store 下載","https://apps.apple.com/tw/app/workschedule/id6812580873"],["網頁版","https://work-schedule.bounceto12340.workers.dev/"],["GitHub","https://github.com/bounce12340/work-schedule"]]},
+ {z:"w2",c:"#be185d",k:"網頁遊戲",t:"藍綠攻防戰",s:"OPEN LAB 2026 第四名",d:"以 2026 臺北市長選戰為題的 1v1 政治諷刺卡牌對戰遊戲，參加 AI 郵報年會 OPEN LAB AI Build Challenge，獲得第四名。",st:"Claude Code・Web・Cloudflare Pages",ln:[["開始遊戲","https://bluegreen-duel.pages.dev/?lang=zh"]]},
+ {z:"w2",c:"#6d28d9",k:"專案管理系統",t:"艾爾水晶 Project Brain",s:"企業內部使用中",d:"自建的專案管理系統，提供 MCP 介面讓 AI Agent 直接寫入進度與排程，自動產生月報與儀表板。下一步規劃為多企業版本。",st:"Claude Code・MCP・AgentMail",ln:[]},
+ {z:"w2",c:"#0369a1",k:"多代理人系統",t:"Hermes 多代理人遙控",s:"開發中",d:"家中電腦運行 Hermes Agent 作為總管，下轄法規、工程、行政子代理人，以 Discord 從手機派工；另有專門產生新代理人的 Dr Eggbot。",st:"Hermes Agent・Discord",ln:[]},
+ {z:"",c:"#334155",k:"桌面工具",t:"AI Usage Monitor",s:"開源",d:"常駐最上層的 Windows 小工具，即時顯示 Claude Code 與 Codex 用量。",st:"Python・PySide6",ln:[["GitHub","https://github.com/bounce12340/ai-usage-monitor"]]},
+ {z:"",c:"#9d174d",k:"Agent 技能",t:"AK Threads Booster",s:"開源",d:"Threads 貼文優化技能的擴充版，加入 Instagram 圖文與 Reels 審閱。",st:"Agent Skill・SKILL.md",ln:[["GitHub","https://github.com/bounce12340/ak-threads-booster"]]},
+ {z:"w2",c:"#15803d",k:"教學範例",t:"天義吃什麼？午餐抽籤",s:"上線",d:"為 AI 社課學員做的激勵範例：幾分鐘內用 AI 做出全公司都在用的午餐抽籤網頁。",st:"Claude Code・GitHub Pages",ln:[["開啟網頁","https://bounce12340.github.io/lunch-lottery/"]]}
+];
+document.getElementById('workGrid').innerHTML=works.map(w=>`<article class="t work ${w.z}" style="--c:${w.c}"><div class="top"><small>${w.k}<span>${w.s}</span></small><h3>${w.t}</h3></div><div class="b"><p>${w.d}</p><div class="st">${w.st}</div>${w.ln.length?`<div class="ln">${w.ln.map(([a,u])=>`<a href="${u}">${a}</a>`).join('')}</div>`:''}</div></article>`).join('');
+
+const MAIL='bounceto12340@gmail.com';
+const mhref='mailto:'+MAIL+'?subject='+encodeURIComponent('授課／指導邀請')+'&body='+encodeURIComponent('Josh 您好：\n\n我們是（單位名稱），想邀請您擔任（授課／指導）講師。\n\n主題：\n對象與人數：\n日期與時數：\n地點（實體／線上）：\n聯絡人與電話：\n\n謝謝！');
+document.querySelectorAll('[data-mail]').forEach(a=>a.href=mhref);
+const toast=document.getElementById('toast');let tt;
+const say=m=>{toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2600)};
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(MAIL);say('已複製信箱：'+MAIL)}catch(e){say('請手動複製：'+MAIL)}}));
+const tb=document.getElementById('toTop');
+const onS=()=>tb.classList.toggle('on',scrollY>500);addEventListener('scroll',onS,{passive:true});onS();
+tb.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+}
+</script>
+</body>
+</html>
